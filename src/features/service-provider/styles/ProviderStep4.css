@@ -1,0 +1,373 @@
+.provider-password-page {
+  min-height: 100vh;
+  width: 100%;
+  background: #eeeaff;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #201747;
+}
+
+/* Header */
+
+.provider-password-header {
+  width: 100%;
+  height: 128px;
+  background: #100d19;
+  display: flex;
+  align-items: center;
+  padding: 0 6.7%;
+}
+
+.password-brand {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+}
+
+.password-brand-icon {
+  width: 73px;
+  height: 73px;
+  background: #b88cf7;
+  color: #201747;
+  border-radius: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.password-brand-icon svg {
+  width: 51px;
+  height: 51px;
+}
+
+.password-brand h1 {
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Main Container */
+
+.provider-password-container {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 38px 0 30px;
+}
+
+/* Progress Bar */
+
+.password-progress {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.password-progress-step {
+  text-align: center;
+  color: #4924cb;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.password-progress-line {
+  height: 8px;
+  width: 100%;
+  background: #d9d5e9;
+  margin-bottom: 13px;
+}
+
+.password-progress-step.completed .password-progress-line,
+.password-progress-step.active .password-progress-line {
+  background: #4924cb;
+}
+
+/* Password Card */
+
+.provider-password-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 29px;
+  padding: 90px 46px 46px;
+}
+
+.provider-password-card h2 {
+  font-size: 35px;
+  font-weight: 700;
+  color: #201747;
+  margin: 0 0 38px;
+}
+
+.password-instruction {
+  font-size: 27px;
+  line-height: 1.5;
+  margin: 0 0 34px;
+  color: #201747;
+}
+
+/* Password Fields */
+
+.password-field {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.password-field label {
+  font-size: 27px;
+  font-weight: 600;
+  color: #201747;
+}
+
+.password-field input {
+  width: 100%;
+  height: 88px;
+  border: 1.5px solid #d5d1e5;
+  border-radius: 15px;
+  padding: 0 20px;
+  font-size: 24px;
+  color: #201747;
+  background: #ffffff;
+  outline: none;
+}
+
+.password-field input:focus {
+  border-color: #4924cb;
+  box-shadow: 0 0 0 3px rgba(73, 36, 203, 0.1);
+}
+
+/* Show Password */
+
+.show-password-option {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 25px 7px 0;
+  font-size: 26px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.show-password-option input {
+  width: 24px;
+  height: 24px;
+  accent-color: #4924cb;
+  cursor: pointer;
+}
+
+/* Error Message */
+
+.password-error {
+  color: #c62828;
+  font-size: 17px;
+  margin: 16px 7px 0;
+  line-height: 1.5;
+}
+
+/* Navigation Buttons */
+
+.password-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 55px;
+  gap: 20px;
+}
+
+.password-back-button,
+.password-register-button {
+  min-height: 84px;
+  padding: 0 42px;
+  border: none;
+  border-radius: 15px;
+  font-size: 27px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.password-back-button {
+  background: #f4f1ff;
+  color: #201747;
+}
+
+.password-back-button:hover {
+  background: #e9e3ff;
+}
+
+.password-register-button {
+  background: #4924cb;
+  color: #ffffff;
+}
+
+.password-register-button:hover {
+  background: #3515a8;
+  transform: translateY(-2px);
+}
+
+.password-back-button span,
+.password-register-button span {
+  font-size: 28px;
+}
+
+/* Prototype Notice */
+
+.password-prototype-notice {
+  text-align: center;
+  font-size: 20px;
+  color: #201747;
+  margin: 25px 0 0;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .provider-password-container {
+    width: 90%;
+  }
+
+  .provider-password-card {
+    padding: 60px 32px 35px;
+  }
+
+  .provider-password-card h2 {
+    font-size: 29px;
+  }
+
+  .password-instruction {
+    font-size: 21px;
+  }
+
+  .password-field label {
+    font-size: 22px;
+  }
+
+  .show-password-option {
+    font-size: 21px;
+  }
+
+  .password-back-button,
+  .password-register-button {
+    min-height: 68px;
+    padding: 0 25px;
+    font-size: 21px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .provider-password-header {
+    height: 85px;
+    padding: 0 5%;
+  }
+
+  .password-brand {
+    gap: 13px;
+  }
+
+  .password-brand-icon {
+    width: 49px;
+    height: 49px;
+    border-radius: 12px;
+  }
+
+  .password-brand-icon svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  .password-brand h1 {
+    font-size: 25px;
+  }
+
+  .provider-password-container {
+    width: 92%;
+    padding-top: 25px;
+  }
+
+  .password-progress {
+    gap: 5px;
+    margin-bottom: 23px;
+  }
+
+  .password-progress-step {
+    font-size: 13px;
+  }
+
+  .password-progress-line {
+    height: 5px;
+    margin-bottom: 9px;
+  }
+
+  .provider-password-card {
+    padding: 35px 20px 28px;
+    border-radius: 20px;
+  }
+
+  .provider-password-card h2 {
+    font-size: 23px;
+    margin-bottom: 22px;
+  }
+
+  .password-instruction {
+    font-size: 16px;
+    margin-bottom: 27px;
+  }
+
+  .password-field {
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .password-field label {
+    font-size: 17px;
+  }
+
+  .password-field input {
+    height: 57px;
+    padding: 0 13px;
+    font-size: 17px;
+  }
+
+  .show-password-option {
+    font-size: 16px;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .show-password-option input {
+    width: 20px;
+    height: 20px;
+  }
+
+  .password-error {
+    font-size: 14px;
+  }
+
+  .password-navigation {
+    margin-top: 35px;
+    gap: 10px;
+  }
+
+  .password-back-button,
+  .password-register-button {
+    min-height: 55px;
+    padding: 0 15px;
+    font-size: 15px;
+    border-radius: 11px;
+  }
+
+  .password-back-button span,
+  .password-register-button span {
+    font-size: 17px;
+  }
+
+  .password-prototype-notice {
+    font-size: 13px;
+    line-height: 1.5;
+    padding: 0 10px;
+  }
+}

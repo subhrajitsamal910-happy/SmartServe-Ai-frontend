@@ -1,0 +1,282 @@
+/* Main Page Background */
+.provider-welcome-page {
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+  background: #eeeaff;
+  padding: 40px 6.4%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #201747;
+}
+
+/* Main White Card */
+.provider-welcome-card {
+  width: 100%;
+  max-width: 1184px;
+  min-height: 700px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border-radius: 30px;
+  padding: 48px;
+  display: grid;
+  grid-template-columns: 1.45fr 0.9fr;
+  gap: 40px;
+}
+
+/* Left Content */
+.provider-welcome-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Brand */
+.provider-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 14px;
+  background: #f7f5ff;
+  border-radius: 20px;
+  margin-bottom: 44px;
+}
+
+.provider-brand-icon {
+  width: 110px;
+  height: 100px;
+  color: #4322c5;
+  flex-shrink: 0;
+}
+
+.provider-brand-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.provider-brand-text h2 {
+  margin: 0;
+  color: #3217a4;
+  font-size: clamp(25px, 3vw, 43px);
+  font-weight: 750;
+  letter-spacing: -1.5px;
+  white-space: nowrap;
+}
+
+.provider-brand-text p {
+  margin: 5px 0 0;
+  color: #201747;
+  font-size: clamp(15px, 1.7vw, 23px);
+  font-weight: 700;
+}
+
+/* Welcome Heading */
+.provider-welcome-text h1 {
+  margin: 0;
+  color: #201747;
+  font-size: clamp(38px, 4.8vw, 66px);
+  line-height: 1.12;
+  font-weight: 750;
+  letter-spacing: -1.5px;
+}
+
+.provider-welcome-description {
+  margin: 36px 0 34px;
+  color: #28213f;
+  font-size: clamp(19px, 2.25vw, 31px);
+  line-height: 1.45;
+}
+
+/* Benefits */
+.provider-benefits {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.provider-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #28213f;
+  font-size: clamp(19px, 2.15vw, 30px);
+}
+
+.benefit-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  background: #64b84d;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+/* Right Content */
+.provider-welcome-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding-top: 32px;
+}
+
+/* Illustration */
+.provider-illustration {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  height: 500px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 22px;
+}
+
+/* Start Registration Button */
+.provider-start-button {
+  width: 100%;
+  max-width: 380px;
+  min-height: 75px;
+  padding: 18px 24px;
+  border: none;
+  border-radius: 17px;
+  background: linear-gradient(110deg, #4924cb, #4c25c9);
+  color: #ffffff;
+  font-size: clamp(19px, 2.1vw, 29px);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.provider-start-button span {
+  font-size: 34px;
+  line-height: 1;
+}
+
+.provider-start-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(70, 35, 190, 0.25);
+}
+
+.provider-start-button:focus-visible {
+  outline: 3px solid #201747;
+  outline-offset: 4px;
+}
+
+/* Prototype Notice */
+.provider-prototype-notice {
+  margin: 26px 0 0;
+  color: #201747;
+  text-align: center;
+  font-size: clamp(15px, 1.8vw, 23px);
+}
+
+/* Tablet Responsive */
+@media (max-width: 1000px) {
+  .provider-welcome-page {
+    padding: 30px;
+  }
+
+  .provider-welcome-card {
+    padding: 35px;
+    grid-template-columns: 1.2fr 0.9fr;
+    gap: 25px;
+  }
+
+  .provider-brand-icon {
+    width: 85px;
+    height: 85px;
+  }
+
+  .provider-illustration {
+    height: 420px;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 700px) {
+  .provider-welcome-page {
+    padding: 18px 14px;
+    justify-content: flex-start;
+  }
+
+  .provider-welcome-card {
+    min-height: auto;
+    padding: 25px 20px;
+    border-radius: 22px;
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .provider-brand {
+    margin-bottom: 30px;
+    padding: 7px 10px;
+  }
+
+  .provider-brand-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .provider-brand-text h2 {
+    font-size: 25px;
+  }
+
+  .provider-brand-text p {
+    font-size: 14px;
+  }
+
+  .provider-welcome-text h1 {
+    font-size: clamp(36px, 9vw, 48px);
+  }
+
+  .provider-welcome-description {
+    margin: 22px 0;
+    font-size: 19px;
+  }
+
+  .desktop-break {
+    display: none;
+  }
+
+  .provider-benefits li {
+    font-size: 19px;
+  }
+
+  .provider-welcome-side {
+    align-items: center;
+    gap: 24px;
+    padding-top: 0;
+  }
+
+  .provider-illustration {
+    width: 100%;
+    max-width: 340px;
+    height: 350px;
+  }
+
+  .provider-start-button {
+    max-width: none;
+    min-height: 65px;
+    font-size: 20px;
+  }
+
+  .provider-prototype-notice {
+    margin: 18px 8px 0;
+    font-size: 14px;
+  }
+}
