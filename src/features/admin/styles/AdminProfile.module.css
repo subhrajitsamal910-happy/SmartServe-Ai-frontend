@@ -1,0 +1,683 @@
+/* Admin Profile page. Colour tokens come from .shell in AdminDashboard.module.css. */
+.page {
+  --profile-gap: clamp(8px, 1vw, 16px);
+  display: grid;
+  gap: var(--profile-gap);
+}
+
+/* ---------- Banner ---------- */
+.banner {
+  --banner-height: clamp(104px, 10.5vw, 158px);
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 1.6vw, 26px);
+  height: var(--banner-height);
+  padding-left: clamp(16px, 2vw, 34px);
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(110deg, #ede4ff 0%, #dfd1ff 50%, #cdb8ff 100%);
+}
+
+.banner::before,
+.banner::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.banner::before {
+  right: 26%;
+  bottom: -170px;
+  width: 330px;
+  height: 260px;
+}
+
+.banner::after {
+  top: -150px;
+  right: -40px;
+  width: 340px;
+  height: 300px;
+}
+
+.shield {
+  flex: none;
+  width: auto;
+  height: calc(var(--banner-height) * 0.7);
+}
+
+.bannerDivider {
+  flex: none;
+  width: 1px;
+  height: 56%;
+  background: rgba(87, 38, 212, 0.3);
+}
+
+.bannerCopy {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-width: 0;
+}
+
+.page .bannerCopy h1 {
+  font-size: clamp(21px, 2.1vw, 32px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.page .bannerCopy p {
+  margin-top: 5px;
+  color: #4a4168;
+  font-size: clamp(13px, 1.05vw, 16px);
+  font-weight: 500;
+}
+
+.slogan {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  width: 18%;
+  height: auto;
+}
+
+.bannerArt {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  align-self: flex-end;
+  height: calc(var(--banner-height) * 0.94);
+  aspect-ratio: 1829 / 860;
+}
+
+.laptop {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.plant {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: auto;
+  height: 76%;
+}
+
+/* ---------- Central grid ---------- */
+.profileGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 24fr) minmax(0, 23fr) minmax(0, 31fr) minmax(0, 22fr);
+  grid-template-areas:
+    "identity info info info"
+    "identity . security photo"
+    "metrics metrics security photo";
+  gap: var(--profile-gap);
+  align-items: stretch;
+}
+
+.profileGrid > * {
+  min-width: 0;
+}
+
+.identity { grid-area: identity; }
+.info { grid-area: info; }
+.security { grid-area: security; }
+.photo { grid-area: photo; }
+.metrics { grid-area: metrics; }
+
+/* Identity */
+.identity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.portrait {
+  position: relative;
+  width: min(152px, 74%);
+  margin: 4px 0 12px;
+}
+
+.portrait img,
+.photoBody img,
+.photoDialog img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border: 3px solid #7a4bf0;
+  border-radius: 50%;
+  background: var(--lavender);
+  object-fit: cover;
+}
+
+.page .portrait button {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: var(--purple);
+  color: #fff;
+  transition: background 200ms;
+}
+
+.page .portrait button:hover {
+  background: var(--purple-dark);
+}
+
+.page .identity h2 {
+  max-width: 100%;
+  font-size: 20px;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.rolePill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 4px 13px;
+  border-radius: 20px;
+  background: var(--purple);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.rolePill svg {
+  color: #ffc93c;
+}
+
+.page .dates {
+  display: grid;
+  flex: 1;
+  align-content: space-evenly;
+  gap: 10px;
+  width: 100%;
+  margin-top: 14px;
+  padding-top: 13px;
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+
+.dates > div,
+.detail {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  column-gap: 10px;
+  align-items: start;
+}
+
+.dates svg,
+.detail svg {
+  grid-row: span 2;
+  margin-top: 2px;
+  color: var(--purple);
+}
+
+.dates dt,
+.detail dt {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.dates dd,
+.detail dd {
+  grid-column: 2;
+  font-size: 13.5px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* Personal information */
+.info > :first-child {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.page .compactButton {
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: 9px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.infoColumns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.infoColumns dl {
+  display: grid;
+  align-content: start;
+  gap: 11px;
+}
+
+.infoColumns dl + dl {
+  padding-left: clamp(14px, 1.8vw, 28px);
+  border-left: 1px solid var(--border);
+}
+
+.infoColumns dl:first-child {
+  padding-right: 14px;
+}
+
+/* Metrics */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(6px, 0.7vw, 11px);
+}
+
+.page .metric {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 116px;
+  padding: 10px 4px;
+  border-radius: 13px;
+  text-align: center;
+  transition: transform 200ms, box-shadow 200ms;
+}
+
+.page .metric:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(75, 40, 150, 0.13);
+}
+
+.metric strong {
+  margin-top: 7px;
+  color: var(--text);
+  font-size: clamp(14px, 1.3vw, 21px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.metric span {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.25;
+}
+
+.page .purple { color: var(--purple); background: #ede5ff; }
+.page .blue { color: var(--blue); background: #e3eaff; }
+.page .green { color: var(--green); background: #dcf6ea; }
+.page .orange { color: var(--orange); background: #ffead9; }
+
+/* Security */
+.securityRows li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 60px;
+  padding: 8px 0;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.securityRows li + li {
+  border-top: 1px solid var(--border);
+}
+
+.securityRows svg {
+  flex: none;
+  color: var(--purple);
+}
+
+.securityRows li > span {
+  flex: 1;
+  min-width: 0;
+}
+
+.securityRows small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.page .changePill {
+  min-height: 34px;
+  padding: 0 14px;
+  border-radius: 17px;
+  background: var(--lavender);
+  color: var(--purple);
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 200ms;
+}
+
+.page .changePill:hover {
+  background: #e6dbff;
+}
+
+/* Picture */
+.photo {
+  display: flex;
+  flex-direction: column;
+}
+
+.photoBody {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.photoBody img {
+  width: min(126px, 80%);
+}
+
+.page .photoBody button {
+  max-width: 100%;
+  padding: 0 12px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* ---------- Bottom row ---------- */
+.bottomRow {
+  display: grid;
+  grid-template-columns: minmax(0, 65fr) minmax(0, 35fr);
+  gap: var(--profile-gap);
+}
+
+.summaryBody {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: center;
+}
+
+.summaryList {
+  padding-right: 18px;
+  border-right: 1px solid var(--border);
+}
+
+.summaryList > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 12px;
+  padding: 8px 0;
+}
+
+.summaryList dt {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.summaryList dd {
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.summaryList .statusActive {
+  color: var(--green);
+}
+
+/* The range thumb is 20px wide, so its centre travels between 10px insets.
+   The plot uses the same insets, which keeps the thumb over each dot. */
+.sparkline {
+  position: relative;
+  height: 128px;
+  margin-left: 14px;
+}
+
+.plot {
+  position: absolute;
+  inset: 0 10px;
+}
+
+.plot svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.plot i {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #5e2ae3;
+  transform: translate(-50%, -50%);
+  transition: transform 150ms;
+}
+
+.plot .dotActive {
+  transform: translate(-50%, -50%) scale(1.45);
+}
+
+.plot b {
+  position: absolute;
+  padding: 3px 9px;
+  border-radius: 8px;
+  background: #5e2ae3;
+  color: #fff;
+  font-size: 12px;
+  transform: translate(-50%, calc(-100% - 11px));
+  transition: left 150ms, top 150ms;
+}
+
+.plot .calloutStart { transform: translate(-10px, calc(-100% - 11px)); }
+.plot .calloutEnd { transform: translate(calc(-100% + 10px), calc(-100% - 11px)); }
+
+.page .sparkline input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border-radius: 10px;
+  background: transparent;
+  appearance: none;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+.sparkline input::-webkit-slider-thumb {
+  width: 20px;
+  height: 128px;
+  appearance: none;
+  background: transparent;
+}
+
+.sparkline input::-moz-range-thumb {
+  width: 20px;
+  height: 128px;
+  border: 0;
+  background: transparent;
+}
+
+.sparkline input::-moz-range-track {
+  background: transparent;
+}
+
+.thanks {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: clamp(14px, 1.5vw, 24px);
+  border-radius: 16px;
+  background: linear-gradient(120deg, #4a1fc4 0%, #6b38f4 60%, #8b5cf6 100%);
+  color: #fff;
+}
+
+.thanks > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.page .thanks h2 {
+  margin-top: 7px;
+  font-size: clamp(16px, 1.35vw, 21px);
+  line-height: 1.3;
+}
+
+.page .thanks p {
+  margin-top: 7px;
+  font-size: 13px;
+}
+
+.thanks img {
+  flex: none;
+  width: 36%;
+  max-width: 150px;
+  height: auto;
+}
+
+/* ---------- Dialog content (rendered outside .page) ---------- */
+.readOnly.readOnly {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--lavender);
+}
+
+.readOnly dt {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.readOnly dd {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.photoDialog {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.photoDialog img {
+  width: 176px;
+}
+
+.photoDialog small {
+  color: var(--muted);
+}
+
+.demoNote.demoNote {
+  display: flex;
+  gap: 10px;
+  padding: 11px 13px;
+  border-radius: 11px;
+  background: var(--orange-bg);
+  color: #7c3a06;
+  font-size: 13px;
+}
+
+.demoNote svg {
+  flex: none;
+}
+
+.passwordForm {
+  margin-top: 15px;
+}
+
+.passwordField {
+  position: relative;
+  grid-column: 1 / -1;
+}
+
+.passwordField.passwordField input {
+  padding-right: 48px;
+}
+
+.passwordField.passwordField button {
+  position: absolute;
+  top: 25px;
+  right: 3px;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 40px;
+  border-radius: 9px;
+  color: var(--muted);
+}
+
+.demoResult.demoResult {
+  grid-column: 1 / -1;
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 960px) {
+  .info,
+  .security,
+  .photo,
+  .identity { padding: 12px; }
+  .securityRows li { gap: 8px; font-size: 13px; }
+  .page .profileGrid h2 { gap: 6px; font-size: 15px; }
+  .page .identity h2 { font-size: 18px; }
+}
+
+@media (max-width: 840px) {
+  .profileGrid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr);
+    grid-template-areas:
+      "identity info"
+      "metrics metrics"
+      "photo security";
+  }
+
+  .bottomRow { grid-template-columns: minmax(0, 1fr); }
+  .slogan { width: 16%; }
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 640px) {
+  .banner {
+    flex-wrap: wrap;
+    align-content: flex-start;
+    height: auto;
+    padding: 15px 16px 0;
+    --banner-height: 104px;
+  }
+
+  .shield { height: 62px; }
+  .bannerDivider { height: 52px; }
+  .bannerCopy { flex: 1 1 calc(100% - 100px); }
+  .slogan { width: 40%; max-width: 170px; margin-right: auto; }
+  .bannerArt { flex: 0 1 auto; height: auto; width: 50%; max-width: 230px; margin-right: -8px; }
+
+  .profileGrid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "identity" "info" "metrics" "security" "photo";
+  }
+
+  .portrait { width: 128px; }
+  .metrics { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .metric strong { font-size: 19px; }
+  .infoColumns { grid-template-columns: minmax(0, 1fr); gap: 11px; }
+  .infoColumns dl:first-child { padding-right: 0; }
+  .infoColumns dl + dl { padding-left: 0; border-left: 0; }
+  .summaryBody { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .summaryList { padding-right: 0; border-right: 0; }
+  .sparkline { margin-left: 0; }
+}

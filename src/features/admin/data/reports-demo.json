@@ -1,0 +1,4428 @@
+{
+  "mode": "demo",
+  "timezone": "Asia/Kolkata",
+  "asOf": "2026-06-28",
+  "start": "2025-06-29",
+  "currency": "INR",
+  "users": 1240,
+  "providers": 412,
+  "illustrativeGrowthPct": {
+    "users": 12,
+    "providers": 10,
+    "bookings": 18,
+    "revenue": 20,
+    "byService": {
+      "Plumbing": 22,
+      "Home Cleaning": 18,
+      "Electrical": 15,
+      "Car Services": 9,
+      "Pet Care": 7
+    }
+  },
+  "daily": [
+    {
+      "date": "2025-06-29",
+      "bookings": 9,
+      "revenueINR": 938,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-06-30",
+      "bookings": 14,
+      "revenueINR": 1312,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 4,
+        "Electrical": 1,
+        "Car Services": 3,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-07-01",
+      "bookings": 10,
+      "revenueINR": 1012,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 3,
+        "Electrical": 0,
+        "Car Services": 3,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-07-02",
+      "bookings": 6,
+      "revenueINR": 607,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-07-03",
+      "bookings": 9,
+      "revenueINR": 856,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 1,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-07-04",
+      "bookings": 9,
+      "revenueINR": 1029,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-07-05",
+      "bookings": 10,
+      "revenueINR": 972,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 4,
+        "Electrical": 2,
+        "Car Services": 3,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-07-06",
+      "bookings": 9,
+      "revenueINR": 783,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-07-07",
+      "bookings": 7,
+      "revenueINR": 737,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 1,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-07-08",
+      "bookings": 9,
+      "revenueINR": 829,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 4,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-07-09",
+      "bookings": 6,
+      "revenueINR": 698,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-07-10",
+      "bookings": 10,
+      "revenueINR": 911,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 4,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2025-07-11",
+      "bookings": 7,
+      "revenueINR": 609,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 3,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-07-12",
+      "bookings": 7,
+      "revenueINR": 765,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 0,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-07-13",
+      "bookings": 8,
+      "revenueINR": 704,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-07-14",
+      "bookings": 5,
+      "revenueINR": 521,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 0,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-07-15",
+      "bookings": 6,
+      "revenueINR": 619,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 0,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-07-16",
+      "bookings": 10,
+      "revenueINR": 901,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 0,
+        "Electrical": 2,
+        "Car Services": 3,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-07-17",
+      "bookings": 7,
+      "revenueINR": 808,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-07-18",
+      "bookings": 7,
+      "revenueINR": 815,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-07-19",
+      "bookings": 7,
+      "revenueINR": 638,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 0,
+        "Electrical": 3,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-07-20",
+      "bookings": 9,
+      "revenueINR": 1038,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-07-21",
+      "bookings": 6,
+      "revenueINR": 577,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 0,
+        "Electrical": 4,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-07-22",
+      "bookings": 8,
+      "revenueINR": 769,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 1,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-07-23",
+      "bookings": 7,
+      "revenueINR": 659,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 1,
+        "Electrical": 0,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-07-24",
+      "bookings": 11,
+      "revenueINR": 991,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2025-07-25",
+      "bookings": 10,
+      "revenueINR": 1002,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 4,
+        "Electrical": 3,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-07-26",
+      "bookings": 7,
+      "revenueINR": 765,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-07-27",
+      "bookings": 5,
+      "revenueINR": 542,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-07-28",
+      "bookings": 7,
+      "revenueINR": 673,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 3,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-07-29",
+      "bookings": 7,
+      "revenueINR": 794,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-07-30",
+      "bookings": 10,
+      "revenueINR": 1123,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 0,
+        "Electrical": 2,
+        "Car Services": 4,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-07-31",
+      "bookings": 6,
+      "revenueINR": 553,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-01",
+      "bookings": 11,
+      "revenueINR": 1275,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 1,
+        "Electrical": 3,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-08-02",
+      "bookings": 10,
+      "revenueINR": 1035,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2025-08-03",
+      "bookings": 5,
+      "revenueINR": 549,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-04",
+      "bookings": 7,
+      "revenueINR": 840,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 3,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-08-05",
+      "bookings": 9,
+      "revenueINR": 941,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-08-06",
+      "bookings": 10,
+      "revenueINR": 942,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 0,
+        "Electrical": 3,
+        "Car Services": 4,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-07",
+      "bookings": 8,
+      "revenueINR": 869,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 0,
+        "Electrical": 5,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-08-08",
+      "bookings": 9,
+      "revenueINR": 1071,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 4,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-08-09",
+      "bookings": 9,
+      "revenueINR": 1053,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-10",
+      "bookings": 10,
+      "revenueINR": 1045,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 3,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-11",
+      "bookings": 5,
+      "revenueINR": 538,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-08-12",
+      "bookings": 8,
+      "revenueINR": 828,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 2,
+        "Electrical": 0,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-13",
+      "bookings": 6,
+      "revenueINR": 621,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-08-14",
+      "bookings": 11,
+      "revenueINR": 1207,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 0,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-15",
+      "bookings": 5,
+      "revenueINR": 585,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 0,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-08-16",
+      "bookings": 11,
+      "revenueINR": 1002,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 3,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-08-17",
+      "bookings": 7,
+      "revenueINR": 768,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 1,
+        "Electrical": 4,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-08-18",
+      "bookings": 10,
+      "revenueINR": 1025,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 3,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-08-19",
+      "bookings": 9,
+      "revenueINR": 838,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 5,
+        "Electrical": 0,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-08-20",
+      "bookings": 11,
+      "revenueINR": 1264,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 3,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-08-21",
+      "bookings": 5,
+      "revenueINR": 512,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-22",
+      "bookings": 8,
+      "revenueINR": 944,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 0,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-23",
+      "bookings": 10,
+      "revenueINR": 1025,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 3,
+        "Electrical": 3,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-08-24",
+      "bookings": 5,
+      "revenueINR": 554,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 0,
+        "Electrical": 0,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-25",
+      "bookings": 5,
+      "revenueINR": 455,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 0,
+        "Electrical": 0,
+        "Car Services": 3,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-26",
+      "bookings": 7,
+      "revenueINR": 645,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-08-27",
+      "bookings": 5,
+      "revenueINR": 450,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 0,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-28",
+      "bookings": 11,
+      "revenueINR": 1275,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 0,
+        "Electrical": 3,
+        "Car Services": 3,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-29",
+      "bookings": 10,
+      "revenueINR": 900,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-30",
+      "bookings": 9,
+      "revenueINR": 978,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 4,
+        "Electrical": 0,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-08-31",
+      "bookings": 7,
+      "revenueINR": 666,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-09-01",
+      "bookings": 9,
+      "revenueINR": 1074,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-09-02",
+      "bookings": 8,
+      "revenueINR": 826,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 3,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-09-03",
+      "bookings": 5,
+      "revenueINR": 468,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-04",
+      "bookings": 6,
+      "revenueINR": 561,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 1,
+        "Electrical": 3,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-05",
+      "bookings": 8,
+      "revenueINR": 955,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-06",
+      "bookings": 5,
+      "revenueINR": 565,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-09-07",
+      "bookings": 6,
+      "revenueINR": 710,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-08",
+      "bookings": 5,
+      "revenueINR": 624,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 1,
+        "Electrical": 0,
+        "Car Services": 0,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-09",
+      "bookings": 6,
+      "revenueINR": 607,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-09-10",
+      "bookings": 8,
+      "revenueINR": 903,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 3,
+        "Electrical": 0,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-09-11",
+      "bookings": 7,
+      "revenueINR": 647,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 3,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-12",
+      "bookings": 8,
+      "revenueINR": 749,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 5,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-13",
+      "bookings": 9,
+      "revenueINR": 1026,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 3,
+        "Electrical": 3,
+        "Car Services": 3,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-14",
+      "bookings": 9,
+      "revenueINR": 997,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 3,
+        "Car Services": 3,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-15",
+      "bookings": 5,
+      "revenueINR": 452,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 1,
+        "Electrical": 0,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-09-16",
+      "bookings": 9,
+      "revenueINR": 861,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 2,
+        "Electrical": 3,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-17",
+      "bookings": 5,
+      "revenueINR": 559,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-09-18",
+      "bookings": 6,
+      "revenueINR": 568,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-09-19",
+      "bookings": 5,
+      "revenueINR": 527,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 2,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-20",
+      "bookings": 6,
+      "revenueINR": 613,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 0,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-21",
+      "bookings": 9,
+      "revenueINR": 852,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-09-22",
+      "bookings": 5,
+      "revenueINR": 452,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-23",
+      "bookings": 9,
+      "revenueINR": 900,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 3,
+        "Electrical": 3,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-24",
+      "bookings": 10,
+      "revenueINR": 914,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 3,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-09-25",
+      "bookings": 8,
+      "revenueINR": 826,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 3,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-09-26",
+      "bookings": 10,
+      "revenueINR": 903,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 4,
+        "Electrical": 0,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-09-27",
+      "bookings": 8,
+      "revenueINR": 800,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-09-28",
+      "bookings": 9,
+      "revenueINR": 842,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-09-29",
+      "bookings": 5,
+      "revenueINR": 457,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-09-30",
+      "bookings": 8,
+      "revenueINR": 912,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 3,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-10-01",
+      "bookings": 10,
+      "revenueINR": 1087,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 3,
+        "Electrical": 4,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-10-02",
+      "bookings": 12,
+      "revenueINR": 1427,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 3,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-10-03",
+      "bookings": 6,
+      "revenueINR": 584,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 0,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-10-04",
+      "bookings": 7,
+      "revenueINR": 660,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 0,
+        "Electrical": 3,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-10-05",
+      "bookings": 7,
+      "revenueINR": 675,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 0,
+        "Car Services": 3,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-10-06",
+      "bookings": 9,
+      "revenueINR": 1043,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 3,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-10-07",
+      "bookings": 13,
+      "revenueINR": 1453,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 3,
+        "Electrical": 2,
+        "Car Services": 4,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-10-08",
+      "bookings": 9,
+      "revenueINR": 960,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-10-09",
+      "bookings": 6,
+      "revenueINR": 572,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 0,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-10-10",
+      "bookings": 9,
+      "revenueINR": 1015,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 3,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-10-11",
+      "bookings": 10,
+      "revenueINR": 1117,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 4,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-10-12",
+      "bookings": 7,
+      "revenueINR": 725,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-10-13",
+      "bookings": 10,
+      "revenueINR": 861,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 5,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-10-14",
+      "bookings": 12,
+      "revenueINR": 1132,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 4,
+        "Electrical": 6,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-10-15",
+      "bookings": 12,
+      "revenueINR": 1193,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 1,
+        "Electrical": 4,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-10-16",
+      "bookings": 9,
+      "revenueINR": 932,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2025-10-17",
+      "bookings": 6,
+      "revenueINR": 517,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 1,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-10-18",
+      "bookings": 12,
+      "revenueINR": 1033,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 4,
+        "Electrical": 6,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-10-19",
+      "bookings": 13,
+      "revenueINR": 1266,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 7,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-10-20",
+      "bookings": 7,
+      "revenueINR": 761,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 0,
+        "Electrical": 5,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-10-21",
+      "bookings": 5,
+      "revenueINR": 564,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-10-22",
+      "bookings": 12,
+      "revenueINR": 1415,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 1,
+        "Electrical": 5,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-10-23",
+      "bookings": 11,
+      "revenueINR": 1083,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 5,
+        "Electrical": 4,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-10-24",
+      "bookings": 10,
+      "revenueINR": 1097,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2025-10-25",
+      "bookings": 6,
+      "revenueINR": 633,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2025-10-26",
+      "bookings": 5,
+      "revenueINR": 595,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 1,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-10-27",
+      "bookings": 11,
+      "revenueINR": 1207,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 0,
+        "Electrical": 5,
+        "Car Services": 2,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2025-10-28",
+      "bookings": 11,
+      "revenueINR": 1116,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 1,
+        "Electrical": 5,
+        "Car Services": 2,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-10-29",
+      "bookings": 11,
+      "revenueINR": 1015,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 4,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-10-30",
+      "bookings": 13,
+      "revenueINR": 1439,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 5,
+        "Electrical": 0,
+        "Car Services": 2,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2025-10-31",
+      "bookings": 9,
+      "revenueINR": 923,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 0,
+        "Electrical": 4,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-11-01",
+      "bookings": 9,
+      "revenueINR": 1098,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-11-02",
+      "bookings": 8,
+      "revenueINR": 900,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 3,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-11-03",
+      "bookings": 11,
+      "revenueINR": 1109,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 4,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-11-04",
+      "bookings": 7,
+      "revenueINR": 668,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 3,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-11-05",
+      "bookings": 12,
+      "revenueINR": 1197,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 7,
+        "Electrical": 2,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-11-06",
+      "bookings": 11,
+      "revenueINR": 1097,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 4,
+        "Electrical": 3,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-11-07",
+      "bookings": 8,
+      "revenueINR": 713,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-11-08",
+      "bookings": 8,
+      "revenueINR": 866,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 0,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-11-09",
+      "bookings": 8,
+      "revenueINR": 764,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 1,
+        "Electrical": 3,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-11-10",
+      "bookings": 8,
+      "revenueINR": 849,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 1,
+        "Electrical": 0,
+        "Car Services": 4,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-11-11",
+      "bookings": 7,
+      "revenueINR": 728,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 0,
+        "Electrical": 2,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-11-12",
+      "bookings": 8,
+      "revenueINR": 968,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 4,
+        "Electrical": 0,
+        "Car Services": 0,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-11-13",
+      "bookings": 5,
+      "revenueINR": 541,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 0,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-11-14",
+      "bookings": 5,
+      "revenueINR": 446,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-11-15",
+      "bookings": 11,
+      "revenueINR": 1295,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 6,
+        "Electrical": 1,
+        "Car Services": 3,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-11-16",
+      "bookings": 10,
+      "revenueINR": 1125,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 4,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-11-17",
+      "bookings": 11,
+      "revenueINR": 1109,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 4,
+        "Electrical": 2,
+        "Car Services": 3,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-11-18",
+      "bookings": 11,
+      "revenueINR": 1097,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 1,
+        "Electrical": 4,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-11-19",
+      "bookings": 12,
+      "revenueINR": 1401,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 0,
+        "Electrical": 5,
+        "Car Services": 1,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2025-11-20",
+      "bookings": 6,
+      "revenueINR": 643,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-11-21",
+      "bookings": 12,
+      "revenueINR": 1159,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 3,
+        "Electrical": 3,
+        "Car Services": 2,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-11-22",
+      "bookings": 11,
+      "revenueINR": 1260,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 3,
+        "Electrical": 4,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-11-23",
+      "bookings": 10,
+      "revenueINR": 1220,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 3,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-11-24",
+      "bookings": 9,
+      "revenueINR": 1041,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 3,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-11-25",
+      "bookings": 9,
+      "revenueINR": 1089,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 3,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-11-26",
+      "bookings": 11,
+      "revenueINR": 1330,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 2,
+        "Electrical": 4,
+        "Car Services": 3,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-11-27",
+      "bookings": 5,
+      "revenueINR": 493,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-11-28",
+      "bookings": 7,
+      "revenueINR": 817,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 3,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-11-29",
+      "bookings": 8,
+      "revenueINR": 764,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 3,
+        "Electrical": 1,
+        "Car Services": 4,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-11-30",
+      "bookings": 12,
+      "revenueINR": 1413,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 2,
+        "Electrical": 5,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-12-01",
+      "bookings": 12,
+      "revenueINR": 1328,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 6,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-12-02",
+      "bookings": 12,
+      "revenueINR": 1256,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 4,
+        "Electrical": 3,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-12-03",
+      "bookings": 10,
+      "revenueINR": 967,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 3,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-12-04",
+      "bookings": 6,
+      "revenueINR": 532,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-12-05",
+      "bookings": 7,
+      "revenueINR": 684,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-12-06",
+      "bookings": 8,
+      "revenueINR": 718,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 2,
+        "Electrical": 0,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-12-07",
+      "bookings": 7,
+      "revenueINR": 753,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-12-08",
+      "bookings": 11,
+      "revenueINR": 1206,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 5,
+        "Electrical": 3,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-12-09",
+      "bookings": 12,
+      "revenueINR": 1064,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 0,
+        "Electrical": 3,
+        "Car Services": 2,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2025-12-10",
+      "bookings": 10,
+      "revenueINR": 837,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 4,
+        "Electrical": 0,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-12-11",
+      "bookings": 11,
+      "revenueINR": 1184,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 3,
+        "Electrical": 2,
+        "Car Services": 0,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2025-12-12",
+      "bookings": 6,
+      "revenueINR": 508,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 3,
+        "Electrical": 0,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-12-13",
+      "bookings": 12,
+      "revenueINR": 1256,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 3,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-12-14",
+      "bookings": 10,
+      "revenueINR": 867,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 3,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-12-15",
+      "bookings": 12,
+      "revenueINR": 1041,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 3,
+        "Electrical": 1,
+        "Car Services": 3,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-12-16",
+      "bookings": 9,
+      "revenueINR": 789,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 0,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-12-17",
+      "bookings": 7,
+      "revenueINR": 642,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 3,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-12-18",
+      "bookings": 10,
+      "revenueINR": 1126,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 0,
+        "Electrical": 5,
+        "Car Services": 0,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2025-12-19",
+      "bookings": 9,
+      "revenueINR": 798,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-12-20",
+      "bookings": 13,
+      "revenueINR": 1205,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 4,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-12-21",
+      "bookings": 7,
+      "revenueINR": 733,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 4,
+        "Electrical": 1,
+        "Car Services": 0,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-12-22",
+      "bookings": 13,
+      "revenueINR": 1335,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 3,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-12-23",
+      "bookings": 11,
+      "revenueINR": 1096,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 6,
+        "Electrical": 0,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-12-24",
+      "bookings": 13,
+      "revenueINR": 1464,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-12-25",
+      "bookings": 7,
+      "revenueINR": 593,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 1,
+        "Electrical": 1,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-12-26",
+      "bookings": 13,
+      "revenueINR": 1373,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 2,
+        "Electrical": 3,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2025-12-27",
+      "bookings": 8,
+      "revenueINR": 781,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-12-28",
+      "bookings": 10,
+      "revenueINR": 907,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 2,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2025-12-29",
+      "bookings": 10,
+      "revenueINR": 897,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 3,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2025-12-30",
+      "bookings": 11,
+      "revenueINR": 987,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 0,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2025-12-31",
+      "bookings": 13,
+      "revenueINR": 1373,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 1,
+        "Electrical": 2,
+        "Car Services": 3,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-01-01",
+      "bookings": 11,
+      "revenueINR": 928,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 6,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2026-01-02",
+      "bookings": 17,
+      "revenueINR": 1434,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 7,
+        "Electrical": 5,
+        "Car Services": 0,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-01-03",
+      "bookings": 16,
+      "revenueINR": 1319,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 4,
+        "Electrical": 3,
+        "Car Services": 1,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-01-04",
+      "bookings": 11,
+      "revenueINR": 1011,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 3,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2026-01-05",
+      "bookings": 19,
+      "revenueINR": 1602,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 4,
+        "Electrical": 7,
+        "Car Services": 1,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-01-06",
+      "bookings": 18,
+      "revenueINR": 1603,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 5,
+        "Electrical": 2,
+        "Car Services": 5,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-01-07",
+      "bookings": 9,
+      "revenueINR": 759,
+      "byService": {
+        "Plumbing": 1,
+        "Home Cleaning": 5,
+        "Electrical": 1,
+        "Car Services": 2,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2026-01-08",
+      "bookings": 10,
+      "revenueINR": 834,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 1,
+        "Electrical": 4,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-01-09",
+      "bookings": 21,
+      "revenueINR": 2288,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 5,
+        "Electrical": 2,
+        "Car Services": 4,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-01-10",
+      "bookings": 20,
+      "revenueINR": 2009,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 5,
+        "Electrical": 4,
+        "Car Services": 5,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2026-01-11",
+      "bookings": 9,
+      "revenueINR": 844,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 1,
+        "Electrical": 0,
+        "Car Services": 1,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-01-12",
+      "bookings": 12,
+      "revenueINR": 1160,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-01-13",
+      "bookings": 16,
+      "revenueINR": 1592,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 5,
+        "Electrical": 5,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-01-14",
+      "bookings": 13,
+      "revenueINR": 1306,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 5,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-01-15",
+      "bookings": 18,
+      "revenueINR": 1757,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 0,
+        "Electrical": 4,
+        "Car Services": 4,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-01-16",
+      "bookings": 10,
+      "revenueINR": 976,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 3,
+        "Electrical": 4,
+        "Car Services": 0,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-01-17",
+      "bookings": 17,
+      "revenueINR": 1369,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 5,
+        "Electrical": 7,
+        "Car Services": 1,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-01-18",
+      "bookings": 19,
+      "revenueINR": 2071,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 5,
+        "Electrical": 3,
+        "Car Services": 7,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-01-19",
+      "bookings": 19,
+      "revenueINR": 1566,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 4,
+        "Electrical": 3,
+        "Car Services": 2,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-01-20",
+      "bookings": 14,
+      "revenueINR": 1406,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 5,
+        "Electrical": 5,
+        "Car Services": 1,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2026-01-21",
+      "bookings": 20,
+      "revenueINR": 2066,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 5,
+        "Electrical": 3,
+        "Car Services": 3,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-01-22",
+      "bookings": 16,
+      "revenueINR": 1546,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 1,
+        "Electrical": 5,
+        "Car Services": 4,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-01-23",
+      "bookings": 16,
+      "revenueINR": 1304,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 3,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-01-24",
+      "bookings": 19,
+      "revenueINR": 1818,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 6,
+        "Electrical": 5,
+        "Car Services": 2,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-01-25",
+      "bookings": 19,
+      "revenueINR": 1872,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 5,
+        "Electrical": 2,
+        "Car Services": 2,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-01-26",
+      "bookings": 13,
+      "revenueINR": 1232,
+      "byService": {
+        "Plumbing": 0,
+        "Home Cleaning": 5,
+        "Electrical": 2,
+        "Car Services": 1,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-01-27",
+      "bookings": 22,
+      "revenueINR": 2085,
+      "byService": {
+        "Plumbing": 8,
+        "Home Cleaning": 2,
+        "Electrical": 6,
+        "Car Services": 3,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-01-28",
+      "bookings": 18,
+      "revenueINR": 1433,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 6,
+        "Electrical": 0,
+        "Car Services": 4,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-01-29",
+      "bookings": 19,
+      "revenueINR": 2089,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 4,
+        "Electrical": 5,
+        "Car Services": 3,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-01-30",
+      "bookings": 20,
+      "revenueINR": 1687,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 5,
+        "Electrical": 3,
+        "Car Services": 4,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-01-31",
+      "bookings": 19,
+      "revenueINR": 2034,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 2,
+        "Electrical": 2,
+        "Car Services": 8,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-02-01",
+      "bookings": 38,
+      "revenueINR": 3523,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 4,
+        "Electrical": 13,
+        "Car Services": 7,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-02-02",
+      "bookings": 44,
+      "revenueINR": 4294,
+      "byService": {
+        "Plumbing": 8,
+        "Home Cleaning": 20,
+        "Electrical": 8,
+        "Car Services": 5,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-02-03",
+      "bookings": 37,
+      "revenueINR": 3972,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 6,
+        "Electrical": 11,
+        "Car Services": 7,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-02-04",
+      "bookings": 26,
+      "revenueINR": 2335,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 7,
+        "Electrical": 3,
+        "Car Services": 2,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-02-05",
+      "bookings": 40,
+      "revenueINR": 3318,
+      "byService": {
+        "Plumbing": 11,
+        "Home Cleaning": 13,
+        "Electrical": 7,
+        "Car Services": 5,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-02-06",
+      "bookings": 37,
+      "revenueINR": 3936,
+      "byService": {
+        "Plumbing": 11,
+        "Home Cleaning": 8,
+        "Electrical": 8,
+        "Car Services": 4,
+        "Pet Care": 6
+      }
+    },
+    {
+      "date": "2026-02-07",
+      "bookings": 24,
+      "revenueINR": 2272,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 6,
+        "Electrical": 8,
+        "Car Services": 2,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-02-08",
+      "bookings": 34,
+      "revenueINR": 3318,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 10,
+        "Electrical": 5,
+        "Car Services": 4,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-02-09",
+      "bookings": 39,
+      "revenueINR": 4187,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 8,
+        "Electrical": 10,
+        "Car Services": 10,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-02-10",
+      "bookings": 27,
+      "revenueINR": 2899,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 7,
+        "Electrical": 3,
+        "Car Services": 5,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-02-11",
+      "bookings": 44,
+      "revenueINR": 4809,
+      "byService": {
+        "Plumbing": 14,
+        "Home Cleaning": 7,
+        "Electrical": 9,
+        "Car Services": 9,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-02-12",
+      "bookings": 46,
+      "revenueINR": 4849,
+      "byService": {
+        "Plumbing": 14,
+        "Home Cleaning": 12,
+        "Electrical": 8,
+        "Car Services": 6,
+        "Pet Care": 6
+      }
+    },
+    {
+      "date": "2026-02-13",
+      "bookings": 40,
+      "revenueINR": 4528,
+      "byService": {
+        "Plumbing": 15,
+        "Home Cleaning": 11,
+        "Electrical": 3,
+        "Car Services": 9,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-02-14",
+      "bookings": 22,
+      "revenueINR": 1847,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 4,
+        "Electrical": 4,
+        "Car Services": 6,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-02-15",
+      "bookings": 47,
+      "revenueINR": 4403,
+      "byService": {
+        "Plumbing": 22,
+        "Home Cleaning": 9,
+        "Electrical": 7,
+        "Car Services": 6,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-02-16",
+      "bookings": 28,
+      "revenueINR": 2541,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 6,
+        "Electrical": 5,
+        "Car Services": 6,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-02-17",
+      "bookings": 26,
+      "revenueINR": 2664,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 7,
+        "Electrical": 10,
+        "Car Services": 2,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-02-18",
+      "bookings": 34,
+      "revenueINR": 3849,
+      "byService": {
+        "Plumbing": 11,
+        "Home Cleaning": 12,
+        "Electrical": 4,
+        "Car Services": 4,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-02-19",
+      "bookings": 31,
+      "revenueINR": 2965,
+      "byService": {
+        "Plumbing": 12,
+        "Home Cleaning": 4,
+        "Electrical": 5,
+        "Car Services": 6,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-02-20",
+      "bookings": 24,
+      "revenueINR": 2319,
+      "byService": {
+        "Plumbing": 8,
+        "Home Cleaning": 4,
+        "Electrical": 7,
+        "Car Services": 5,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2026-02-21",
+      "bookings": 40,
+      "revenueINR": 4060,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 12,
+        "Electrical": 7,
+        "Car Services": 4,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-02-22",
+      "bookings": 20,
+      "revenueINR": 1913,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 5,
+        "Electrical": 5,
+        "Car Services": 4,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-02-23",
+      "bookings": 25,
+      "revenueINR": 2830,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 7,
+        "Electrical": 5,
+        "Car Services": 3,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-02-24",
+      "bookings": 48,
+      "revenueINR": 5200,
+      "byService": {
+        "Plumbing": 14,
+        "Home Cleaning": 10,
+        "Electrical": 5,
+        "Car Services": 12,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-02-25",
+      "bookings": 20,
+      "revenueINR": 2069,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 4,
+        "Electrical": 4,
+        "Car Services": 6,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-02-26",
+      "bookings": 46,
+      "revenueINR": 4938,
+      "byService": {
+        "Plumbing": 17,
+        "Home Cleaning": 10,
+        "Electrical": 9,
+        "Car Services": 7,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-02-27",
+      "bookings": 37,
+      "revenueINR": 3972,
+      "byService": {
+        "Plumbing": 12,
+        "Home Cleaning": 11,
+        "Electrical": 5,
+        "Car Services": 5,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-02-28",
+      "bookings": 26,
+      "revenueINR": 2690,
+      "byService": {
+        "Plumbing": 8,
+        "Home Cleaning": 7,
+        "Electrical": 6,
+        "Car Services": 4,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-03-01",
+      "bookings": 17,
+      "revenueINR": 1801,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 1,
+        "Electrical": 4,
+        "Car Services": 3,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-03-02",
+      "bookings": 28,
+      "revenueINR": 2858,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 5,
+        "Electrical": 4,
+        "Car Services": 6,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-03-03",
+      "bookings": 39,
+      "revenueINR": 4282,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 11,
+        "Electrical": 7,
+        "Car Services": 6,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-03-04",
+      "bookings": 17,
+      "revenueINR": 1506,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 2,
+        "Electrical": 3,
+        "Car Services": 4,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-03-05",
+      "bookings": 22,
+      "revenueINR": 2331,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 5,
+        "Electrical": 4,
+        "Car Services": 6,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-03-06",
+      "bookings": 18,
+      "revenueINR": 1907,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 4,
+        "Electrical": 3,
+        "Car Services": 6,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-03-07",
+      "bookings": 38,
+      "revenueINR": 3769,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 8,
+        "Electrical": 9,
+        "Car Services": 6,
+        "Pet Care": 6
+      }
+    },
+    {
+      "date": "2026-03-08",
+      "bookings": 39,
+      "revenueINR": 3681,
+      "byService": {
+        "Plumbing": 8,
+        "Home Cleaning": 6,
+        "Electrical": 12,
+        "Car Services": 6,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-03-09",
+      "bookings": 30,
+      "revenueINR": 2687,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 8,
+        "Electrical": 3,
+        "Car Services": 5,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-03-10",
+      "bookings": 29,
+      "revenueINR": 2486,
+      "byService": {
+        "Plumbing": 11,
+        "Home Cleaning": 8,
+        "Electrical": 4,
+        "Car Services": 3,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-03-11",
+      "bookings": 27,
+      "revenueINR": 2938,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 7,
+        "Electrical": 8,
+        "Car Services": 3,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-03-12",
+      "bookings": 23,
+      "revenueINR": 1949,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 5,
+        "Electrical": 3,
+        "Car Services": 5,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-03-13",
+      "bookings": 30,
+      "revenueINR": 2802,
+      "byService": {
+        "Plumbing": 8,
+        "Home Cleaning": 2,
+        "Electrical": 12,
+        "Car Services": 5,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-03-14",
+      "bookings": 28,
+      "revenueINR": 2427,
+      "byService": {
+        "Plumbing": 8,
+        "Home Cleaning": 7,
+        "Electrical": 5,
+        "Car Services": 3,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-03-15",
+      "bookings": 36,
+      "revenueINR": 4022,
+      "byService": {
+        "Plumbing": 11,
+        "Home Cleaning": 10,
+        "Electrical": 5,
+        "Car Services": 6,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-03-16",
+      "bookings": 30,
+      "revenueINR": 2687,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 12,
+        "Electrical": 2,
+        "Car Services": 4,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-03-17",
+      "bookings": 29,
+      "revenueINR": 2793,
+      "byService": {
+        "Plumbing": 2,
+        "Home Cleaning": 6,
+        "Electrical": 7,
+        "Car Services": 10,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-03-18",
+      "bookings": 17,
+      "revenueINR": 1441,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 2,
+        "Electrical": 5,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-03-19",
+      "bookings": 35,
+      "revenueINR": 3607,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 8,
+        "Electrical": 6,
+        "Car Services": 5,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-03-20",
+      "bookings": 28,
+      "revenueINR": 2481,
+      "byService": {
+        "Plumbing": 13,
+        "Home Cleaning": 6,
+        "Electrical": 4,
+        "Car Services": 2,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-03-21",
+      "bookings": 22,
+      "revenueINR": 2246,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 4,
+        "Electrical": 10,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-03-22",
+      "bookings": 31,
+      "revenueINR": 2985,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 10,
+        "Electrical": 5,
+        "Car Services": 4,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-03-23",
+      "bookings": 38,
+      "revenueINR": 4245,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 9,
+        "Electrical": 8,
+        "Car Services": 8,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-03-24",
+      "bookings": 37,
+      "revenueINR": 3884,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 9,
+        "Electrical": 6,
+        "Car Services": 4,
+        "Pet Care": 8
+      }
+    },
+    {
+      "date": "2026-03-25",
+      "bookings": 22,
+      "revenueINR": 2330,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 5,
+        "Electrical": 3,
+        "Car Services": 7,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-03-26",
+      "bookings": 20,
+      "revenueINR": 1791,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 4,
+        "Electrical": 3,
+        "Car Services": 3,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-03-27",
+      "bookings": 17,
+      "revenueINR": 1768,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 3,
+        "Electrical": 4,
+        "Car Services": 3,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-03-28",
+      "bookings": 28,
+      "revenueINR": 2346,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 5,
+        "Electrical": 3,
+        "Car Services": 6,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-03-29",
+      "bookings": 38,
+      "revenueINR": 3550,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 11,
+        "Electrical": 4,
+        "Car Services": 9,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-03-30",
+      "bookings": 19,
+      "revenueINR": 1775,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 5,
+        "Electrical": 3,
+        "Car Services": 0,
+        "Pet Care": 6
+      }
+    },
+    {
+      "date": "2026-03-31",
+      "bookings": 18,
+      "revenueINR": 1525,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 3,
+        "Electrical": 4,
+        "Car Services": 3,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-04-01",
+      "bookings": 45,
+      "revenueINR": 5989,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 14,
+        "Electrical": 7,
+        "Car Services": 9,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-04-02",
+      "bookings": 37,
+      "revenueINR": 5106,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 8,
+        "Electrical": 4,
+        "Car Services": 8,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-04-03",
+      "bookings": 36,
+      "revenueINR": 5146,
+      "byService": {
+        "Plumbing": 12,
+        "Home Cleaning": 6,
+        "Electrical": 7,
+        "Car Services": 8,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-04-04",
+      "bookings": 30,
+      "revenueINR": 3142,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 5,
+        "Electrical": 8,
+        "Car Services": 5,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-04-05",
+      "bookings": 56,
+      "revenueINR": 7107,
+      "byService": {
+        "Plumbing": 12,
+        "Home Cleaning": 16,
+        "Electrical": 12,
+        "Car Services": 11,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-04-06",
+      "bookings": 30,
+      "revenueINR": 3697,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 4,
+        "Electrical": 9,
+        "Car Services": 5,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-04-07",
+      "bookings": 61,
+      "revenueINR": 7066,
+      "byService": {
+        "Plumbing": 16,
+        "Home Cleaning": 15,
+        "Electrical": 14,
+        "Car Services": 11,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-04-08",
+      "bookings": 28,
+      "revenueINR": 3899,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 9,
+        "Electrical": 6,
+        "Car Services": 2,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-04-09",
+      "bookings": 48,
+      "revenueINR": 6033,
+      "byService": {
+        "Plumbing": 12,
+        "Home Cleaning": 15,
+        "Electrical": 7,
+        "Car Services": 12,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-04-10",
+      "bookings": 51,
+      "revenueINR": 6661,
+      "byService": {
+        "Plumbing": 14,
+        "Home Cleaning": 6,
+        "Electrical": 12,
+        "Car Services": 8,
+        "Pet Care": 11
+      }
+    },
+    {
+      "date": "2026-04-11",
+      "bookings": 51,
+      "revenueINR": 6221,
+      "byService": {
+        "Plumbing": 20,
+        "Home Cleaning": 12,
+        "Electrical": 10,
+        "Car Services": 6,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-04-12",
+      "bookings": 58,
+      "revenueINR": 7290,
+      "byService": {
+        "Plumbing": 15,
+        "Home Cleaning": 11,
+        "Electrical": 10,
+        "Car Services": 13,
+        "Pet Care": 9
+      }
+    },
+    {
+      "date": "2026-04-13",
+      "bookings": 31,
+      "revenueINR": 3553,
+      "byService": {
+        "Plumbing": 11,
+        "Home Cleaning": 8,
+        "Electrical": 2,
+        "Car Services": 8,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-04-14",
+      "bookings": 44,
+      "revenueINR": 5096,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 10,
+        "Electrical": 13,
+        "Car Services": 6,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-04-15",
+      "bookings": 51,
+      "revenueINR": 5467,
+      "byService": {
+        "Plumbing": 15,
+        "Home Cleaning": 13,
+        "Electrical": 8,
+        "Car Services": 8,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-04-16",
+      "bookings": 38,
+      "revenueINR": 3933,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 8,
+        "Electrical": 8,
+        "Car Services": 10,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-04-17",
+      "bookings": 32,
+      "revenueINR": 3983,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 3,
+        "Electrical": 7,
+        "Car Services": 8,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-04-18",
+      "bookings": 39,
+      "revenueINR": 4806,
+      "byService": {
+        "Plumbing": 11,
+        "Home Cleaning": 10,
+        "Electrical": 6,
+        "Car Services": 6,
+        "Pet Care": 6
+      }
+    },
+    {
+      "date": "2026-04-19",
+      "bookings": 33,
+      "revenueINR": 3456,
+      "byService": {
+        "Plumbing": 15,
+        "Home Cleaning": 5,
+        "Electrical": 5,
+        "Car Services": 4,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-04-20",
+      "bookings": 48,
+      "revenueINR": 5264,
+      "byService": {
+        "Plumbing": 13,
+        "Home Cleaning": 14,
+        "Electrical": 7,
+        "Car Services": 4,
+        "Pet Care": 10
+      }
+    },
+    {
+      "date": "2026-04-21",
+      "bookings": 44,
+      "revenueINR": 5910,
+      "byService": {
+        "Plumbing": 8,
+        "Home Cleaning": 12,
+        "Electrical": 10,
+        "Car Services": 4,
+        "Pet Care": 10
+      }
+    },
+    {
+      "date": "2026-04-22",
+      "bookings": 41,
+      "revenueINR": 4496,
+      "byService": {
+        "Plumbing": 12,
+        "Home Cleaning": 11,
+        "Electrical": 8,
+        "Car Services": 8,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-04-23",
+      "bookings": 48,
+      "revenueINR": 5619,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 13,
+        "Electrical": 9,
+        "Car Services": 8,
+        "Pet Care": 9
+      }
+    },
+    {
+      "date": "2026-04-24",
+      "bookings": 58,
+      "revenueINR": 7004,
+      "byService": {
+        "Plumbing": 18,
+        "Home Cleaning": 15,
+        "Electrical": 10,
+        "Car Services": 6,
+        "Pet Care": 9
+      }
+    },
+    {
+      "date": "2026-04-25",
+      "bookings": 33,
+      "revenueINR": 3660,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 3,
+        "Electrical": 11,
+        "Car Services": 8,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-04-26",
+      "bookings": 28,
+      "revenueINR": 3864,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 3,
+        "Electrical": 5,
+        "Car Services": 8,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-04-27",
+      "bookings": 42,
+      "revenueINR": 4710,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 11,
+        "Electrical": 9,
+        "Car Services": 11,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-04-28",
+      "bookings": 33,
+      "revenueINR": 4310,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 7,
+        "Electrical": 6,
+        "Car Services": 7,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-04-29",
+      "bookings": 44,
+      "revenueINR": 6018,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 8,
+        "Electrical": 7,
+        "Car Services": 9,
+        "Pet Care": 11
+      }
+    },
+    {
+      "date": "2026-04-30",
+      "bookings": 62,
+      "revenueINR": 6494,
+      "byService": {
+        "Plumbing": 18,
+        "Home Cleaning": 20,
+        "Electrical": 10,
+        "Car Services": 8,
+        "Pet Care": 6
+      }
+    },
+    {
+      "date": "2026-05-01",
+      "bookings": 24,
+      "revenueINR": 3447,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 5,
+        "Electrical": 6,
+        "Car Services": 2,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-05-02",
+      "bookings": 38,
+      "revenueINR": 5458,
+      "byService": {
+        "Plumbing": 13,
+        "Home Cleaning": 10,
+        "Electrical": 5,
+        "Car Services": 6,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-05-03",
+      "bookings": 54,
+      "revenueINR": 6024,
+      "byService": {
+        "Plumbing": 13,
+        "Home Cleaning": 8,
+        "Electrical": 14,
+        "Car Services": 10,
+        "Pet Care": 9
+      }
+    },
+    {
+      "date": "2026-05-04",
+      "bookings": 46,
+      "revenueINR": 5073,
+      "byService": {
+        "Plumbing": 15,
+        "Home Cleaning": 12,
+        "Electrical": 7,
+        "Car Services": 7,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-05-05",
+      "bookings": 39,
+      "revenueINR": 5351,
+      "byService": {
+        "Plumbing": 13,
+        "Home Cleaning": 5,
+        "Electrical": 10,
+        "Car Services": 6,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-05-06",
+      "bookings": 60,
+      "revenueINR": 6540,
+      "byService": {
+        "Plumbing": 20,
+        "Home Cleaning": 17,
+        "Electrical": 10,
+        "Car Services": 8,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-05-07",
+      "bookings": 57,
+      "revenueINR": 6578,
+      "byService": {
+        "Plumbing": 23,
+        "Home Cleaning": 14,
+        "Electrical": 6,
+        "Car Services": 13,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-05-08",
+      "bookings": 26,
+      "revenueINR": 3134,
+      "byService": {
+        "Plumbing": 8,
+        "Home Cleaning": 7,
+        "Electrical": 6,
+        "Car Services": 1,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-05-09",
+      "bookings": 34,
+      "revenueINR": 4796,
+      "byService": {
+        "Plumbing": 8,
+        "Home Cleaning": 11,
+        "Electrical": 8,
+        "Car Services": 5,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-05-10",
+      "bookings": 43,
+      "revenueINR": 5349,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 13,
+        "Electrical": 11,
+        "Car Services": 7,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-05-11",
+      "bookings": 52,
+      "revenueINR": 7201,
+      "byService": {
+        "Plumbing": 20,
+        "Home Cleaning": 8,
+        "Electrical": 16,
+        "Car Services": 5,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-05-12",
+      "bookings": 58,
+      "revenueINR": 6694,
+      "byService": {
+        "Plumbing": 25,
+        "Home Cleaning": 11,
+        "Electrical": 8,
+        "Car Services": 9,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-05-13",
+      "bookings": 45,
+      "revenueINR": 5136,
+      "byService": {
+        "Plumbing": 14,
+        "Home Cleaning": 8,
+        "Electrical": 12,
+        "Car Services": 7,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-05-14",
+      "bookings": 49,
+      "revenueINR": 6095,
+      "byService": {
+        "Plumbing": 14,
+        "Home Cleaning": 11,
+        "Electrical": 10,
+        "Car Services": 9,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-05-15",
+      "bookings": 55,
+      "revenueINR": 6065,
+      "byService": {
+        "Plumbing": 18,
+        "Home Cleaning": 8,
+        "Electrical": 11,
+        "Car Services": 11,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-05-16",
+      "bookings": 57,
+      "revenueINR": 7017,
+      "byService": {
+        "Plumbing": 16,
+        "Home Cleaning": 9,
+        "Electrical": 18,
+        "Car Services": 9,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-05-17",
+      "bookings": 41,
+      "revenueINR": 4942,
+      "byService": {
+        "Plumbing": 11,
+        "Home Cleaning": 11,
+        "Electrical": 7,
+        "Car Services": 7,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-05-18",
+      "bookings": 59,
+      "revenueINR": 7490,
+      "byService": {
+        "Plumbing": 15,
+        "Home Cleaning": 8,
+        "Electrical": 17,
+        "Car Services": 12,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-05-19",
+      "bookings": 47,
+      "revenueINR": 5967,
+      "byService": {
+        "Plumbing": 11,
+        "Home Cleaning": 11,
+        "Electrical": 8,
+        "Car Services": 9,
+        "Pet Care": 8
+      }
+    },
+    {
+      "date": "2026-05-20",
+      "bookings": 58,
+      "revenueINR": 6768,
+      "byService": {
+        "Plumbing": 19,
+        "Home Cleaning": 11,
+        "Electrical": 12,
+        "Car Services": 11,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-05-21",
+      "bookings": 27,
+      "revenueINR": 2908,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 10,
+        "Electrical": 3,
+        "Car Services": 2,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-05-22",
+      "bookings": 41,
+      "revenueINR": 5415,
+      "byService": {
+        "Plumbing": 14,
+        "Home Cleaning": 7,
+        "Electrical": 10,
+        "Car Services": 7,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-05-23",
+      "bookings": 43,
+      "revenueINR": 5404,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 11,
+        "Electrical": 10,
+        "Car Services": 8,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-05-24",
+      "bookings": 26,
+      "revenueINR": 3301,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 8,
+        "Electrical": 4,
+        "Car Services": 7,
+        "Pet Care": 0
+      }
+    },
+    {
+      "date": "2026-05-25",
+      "bookings": 52,
+      "revenueINR": 7535,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 17,
+        "Electrical": 13,
+        "Car Services": 7,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-05-26",
+      "bookings": 42,
+      "revenueINR": 5547,
+      "byService": {
+        "Plumbing": 11,
+        "Home Cleaning": 12,
+        "Electrical": 10,
+        "Car Services": 4,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-05-27",
+      "bookings": 51,
+      "revenueINR": 6213,
+      "byService": {
+        "Plumbing": 13,
+        "Home Cleaning": 13,
+        "Electrical": 10,
+        "Car Services": 8,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-05-28",
+      "bookings": 55,
+      "revenueINR": 7476,
+      "byService": {
+        "Plumbing": 15,
+        "Home Cleaning": 12,
+        "Electrical": 9,
+        "Car Services": 12,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-05-29",
+      "bookings": 24,
+      "revenueINR": 2831,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 7,
+        "Electrical": 2,
+        "Car Services": 4,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-05-30",
+      "bookings": 59,
+      "revenueINR": 7641,
+      "byService": {
+        "Plumbing": 25,
+        "Home Cleaning": 10,
+        "Electrical": 10,
+        "Car Services": 8,
+        "Pet Care": 6
+      }
+    },
+    {
+      "date": "2026-05-31",
+      "bookings": 38,
+      "revenueINR": 5604,
+      "byService": {
+        "Plumbing": 14,
+        "Home Cleaning": 10,
+        "Electrical": 3,
+        "Car Services": 6,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-06-01",
+      "bookings": 25,
+      "revenueINR": 1802,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 8,
+        "Electrical": 3,
+        "Car Services": 7,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-06-02",
+      "bookings": 37,
+      "revenueINR": 2866,
+      "byService": {
+        "Plumbing": 13,
+        "Home Cleaning": 9,
+        "Electrical": 6,
+        "Car Services": 8,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-06-03",
+      "bookings": 42,
+      "revenueINR": 3672,
+      "byService": {
+        "Plumbing": 15,
+        "Home Cleaning": 11,
+        "Electrical": 6,
+        "Car Services": 6,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-06-04",
+      "bookings": 28,
+      "revenueINR": 2190,
+      "byService": {
+        "Plumbing": 8,
+        "Home Cleaning": 6,
+        "Electrical": 9,
+        "Car Services": 2,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-06-05",
+      "bookings": 31,
+      "revenueINR": 2568,
+      "byService": {
+        "Plumbing": 12,
+        "Home Cleaning": 8,
+        "Electrical": 5,
+        "Car Services": 4,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-06-06",
+      "bookings": 25,
+      "revenueINR": 2167,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 7,
+        "Electrical": 4,
+        "Car Services": 3,
+        "Pet Care": 1
+      }
+    },
+    {
+      "date": "2026-06-07",
+      "bookings": 35,
+      "revenueINR": 2657,
+      "byService": {
+        "Plumbing": 11,
+        "Home Cleaning": 12,
+        "Electrical": 4,
+        "Car Services": 5,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-06-08",
+      "bookings": 25,
+      "revenueINR": 2166,
+      "byService": {
+        "Plumbing": 9,
+        "Home Cleaning": 3,
+        "Electrical": 5,
+        "Car Services": 3,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-06-09",
+      "bookings": 30,
+      "revenueINR": 2646,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 15,
+        "Electrical": 4,
+        "Car Services": 3,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-06-10",
+      "bookings": 34,
+      "revenueINR": 2216,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 11,
+        "Electrical": 4,
+        "Car Services": 7,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "bookings": 28,
+      "revenueINR": 2126,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 4,
+        "Electrical": 5,
+        "Car Services": 11,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-06-12",
+      "bookings": 40,
+      "revenueINR": 2638,
+      "byService": {
+        "Plumbing": 20,
+        "Home Cleaning": 7,
+        "Electrical": 4,
+        "Car Services": 5,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-06-13",
+      "bookings": 31,
+      "revenueINR": 2544,
+      "byService": {
+        "Plumbing": 6,
+        "Home Cleaning": 7,
+        "Electrical": 8,
+        "Car Services": 7,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-06-14",
+      "bookings": 21,
+      "revenueINR": 1417,
+      "byService": {
+        "Plumbing": 5,
+        "Home Cleaning": 3,
+        "Electrical": 6,
+        "Car Services": 5,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-06-15",
+      "bookings": 29,
+      "revenueINR": 2535,
+      "byService": {
+        "Plumbing": 10,
+        "Home Cleaning": 5,
+        "Electrical": 5,
+        "Car Services": 6,
+        "Pet Care": 3
+      }
+    },
+    {
+      "date": "2026-06-16",
+      "bookings": 25,
+      "revenueINR": 1898,
+      "byService": {
+        "Plumbing": 3,
+        "Home Cleaning": 6,
+        "Electrical": 5,
+        "Car Services": 7,
+        "Pet Care": 4
+      }
+    },
+    {
+      "date": "2026-06-17",
+      "bookings": 45,
+      "revenueINR": 3796,
+      "byService": {
+        "Plumbing": 13,
+        "Home Cleaning": 9,
+        "Electrical": 7,
+        "Car Services": 11,
+        "Pet Care": 5
+      }
+    },
+    {
+      "date": "2026-06-18",
+      "bookings": 32,
+      "revenueINR": 2749,
+      "byService": {
+        "Plumbing": 7,
+        "Home Cleaning": 9,
+        "Electrical": 9,
+        "Car Services": 5,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-06-19",
+      "bookings": 19,
+      "revenueINR": 1515,
+      "byService": {
+        "Plumbing": 4,
+        "Home Cleaning": 6,
+        "Electrical": 4,
+        "Car Services": 3,
+        "Pet Care": 2
+      }
+    },
+    {
+      "date": "2026-06-20",
+      "bookings": 37,
+      "revenueINR": 3292,
+      "byService": {
+        "Plumbing": 14,
+        "Home Cleaning": 5,
+        "Electrical": 7,
+        "Car Services": 4,
+        "Pet Care": 7
+      }
+    },
+    {
+      "date": "2026-06-21",
+      "bookings": 42,
+      "revenueINR": 3640,
+      "byService": {
+        "Plumbing": 8,
+        "Home Cleaning": 9,
+        "Electrical": 6,
+        "Car Services": 10,
+        "Pet Care": 9
+      }
+    },
+    {
+      "date": "2026-06-22",
+      "bookings": 120,
+      "revenueINR": 12000,
+      "byService": {
+        "Plumbing": 33,
+        "Home Cleaning": 36,
+        "Electrical": 21,
+        "Car Services": 15,
+        "Pet Care": 15
+      }
+    },
+    {
+      "date": "2026-06-23",
+      "bookings": 135,
+      "revenueINR": 13500,
+      "byService": {
+        "Plumbing": 41,
+        "Home Cleaning": 37,
+        "Electrical": 28,
+        "Car Services": 12,
+        "Pet Care": 17
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "bookings": 142,
+      "revenueINR": 14200,
+      "byService": {
+        "Plumbing": 36,
+        "Home Cleaning": 45,
+        "Electrical": 26,
+        "Car Services": 16,
+        "Pet Care": 19
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "bookings": 128,
+      "revenueINR": 12800,
+      "byService": {
+        "Plumbing": 32,
+        "Home Cleaning": 33,
+        "Electrical": 26,
+        "Car Services": 21,
+        "Pet Care": 16
+      }
+    },
+    {
+      "date": "2026-06-26",
+      "bookings": 160,
+      "revenueINR": 16000,
+      "byService": {
+        "Plumbing": 37,
+        "Home Cleaning": 48,
+        "Electrical": 28,
+        "Car Services": 20,
+        "Pet Care": 27
+      }
+    },
+    {
+      "date": "2026-06-27",
+      "bookings": 172,
+      "revenueINR": 17200,
+      "byService": {
+        "Plumbing": 46,
+        "Home Cleaning": 45,
+        "Electrical": 29,
+        "Car Services": 29,
+        "Pet Care": 23
+      }
+    },
+    {
+      "date": "2026-06-28",
+      "bookings": 148,
+      "revenueINR": 14800,
+      "byService": {
+        "Plumbing": 37,
+        "Home Cleaning": 38,
+        "Electrical": 34,
+        "Car Services": 22,
+        "Pet Care": 17
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "demo-1",
+      "type": "booking",
+      "title": "New booking received",
+      "description": "Plumbing Service · ₹800",
+      "time": "2026-06-28T18:28:00+05:30"
+    },
+    {
+      "id": "demo-2",
+      "type": "provider",
+      "title": "New provider registered",
+      "description": "Rohit Kumar",
+      "time": "2026-06-28T18:15:00+05:30"
+    },
+    {
+      "id": "demo-3",
+      "type": "complaint",
+      "title": "Complaint resolved",
+      "description": "Booking #CMP001",
+      "time": "2026-06-28T17:30:00+05:30"
+    }
+  ],
+  "snapshotTime": "2026-06-28T18:30:00+05:30"
+}

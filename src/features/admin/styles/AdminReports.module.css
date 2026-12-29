@@ -1,0 +1,863 @@
+/* Reports & Analytics page. Colour tokens come from .shell in AdminDashboard.module.css. */
+.page {
+  --report-gap: clamp(12px, 1.05vw, 16px);
+  display: grid;
+  gap: var(--report-gap);
+  min-width: 0;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- Banner ---------- */
+.banner {
+  --banner-height: clamp(96px, 8.6vw, 136px);
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 1.5vw, 24px);
+  height: var(--banner-height);
+  padding: 0 clamp(14px, 2vw, 32px);
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(110deg, #efe7ff 0%, #e3d6ff 55%, #d3c0ff 100%);
+}
+
+.banner::before,
+.banner::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.banner::before {
+  right: 24%;
+  bottom: -190px;
+  width: 420px;
+  height: 270px;
+}
+
+.banner::after {
+  top: -170px;
+  right: -60px;
+  width: 400px;
+  height: 300px;
+}
+
+.bannerIcon {
+  flex: none;
+  width: auto;
+  height: 52%;
+  color: var(--purple);
+}
+
+.bannerDivider {
+  flex: none;
+  width: 1px;
+  height: 54%;
+  background: rgba(87, 38, 212, 0.3);
+}
+
+.bannerCopy {
+  flex: 1;
+  min-width: 0;
+}
+
+.page .bannerCopy h1 {
+  font-size: clamp(22px, 2vw, 30px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.page .bannerCopy p {
+  margin-top: 4px;
+  color: #4a4168;
+  font-size: clamp(13px, 1.05vw, 15.5px);
+  font-weight: 500;
+}
+
+.page .slogan {
+  position: relative;
+  flex: none;
+  padding-bottom: 8px;
+  color: var(--purple);
+  font-family: "Segoe Print", "Bradley Hand", cursive;
+  font-size: clamp(14px, 1.35vw, 20px);
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  transform: rotate(-4deg);
+}
+
+.slogan::after {
+  content: "";
+  position: absolute;
+  right: 22%;
+  bottom: 0;
+  left: 28%;
+  height: 7px;
+  border-top: 2.5px solid currentColor;
+  border-radius: 50%;
+}
+
+.bannerArt {
+  display: flex;
+  flex: none;
+  align-items: flex-end;
+  align-self: flex-end;
+  gap: 4px;
+  height: calc(var(--banner-height) * 0.92);
+}
+
+.bannerArt img {
+  display: block;
+  width: auto;
+  object-fit: contain;
+}
+
+.monitor { height: 100%; }
+.plant { height: 67%; }
+
+/* ---------- Data source ---------- */
+.sourceRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px 14px;
+  margin: -4px 2px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.sourceRow b {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.page .textButton,
+.panel .textButton {
+  padding: 3px 2px;
+  border-radius: 5px;
+  color: var(--purple);
+  font-weight: 600;
+  text-align: left;
+}
+
+.textButton:hover {
+  text-decoration: underline;
+}
+
+.alert {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  color: var(--orange);
+  background: var(--orange-bg);
+}
+
+/* ---------- Summary ---------- */
+.summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--report-gap);
+}
+
+.page .kpi {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  padding: 14px 15px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  text-align: left;
+  transition: border-color 200ms, box-shadow 200ms;
+}
+
+.page .kpi:hover {
+  border-color: #cdbcf7;
+  box-shadow: 0 8px 22px rgba(75, 40, 150, 0.12);
+}
+
+.kpiIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  color: var(--purple);
+  background: #ece3ff;
+}
+
+.kpiOrange {
+  color: #c2560a;
+  background: #ffeeda;
+}
+
+.kpiText {
+  flex: 1;
+  min-width: 0;
+}
+
+.kpiTitle,
+.kpiText small {
+  display: block;
+  color: var(--muted);
+}
+
+.kpiTitle { font-size: 13.5px; font-weight: 600; }
+.kpiText small { font-size: 12px; }
+
+.kpiValue {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1px 8px;
+}
+
+.kpiValue strong {
+  font-size: clamp(20px, 1.65vw, 25px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.growth {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 7px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.growth svg { stroke-width: 3; }
+.up { color: #0a6f4b; background: var(--green-bg); }
+.down { color: var(--red-text); background: var(--red-bg); }
+.flat { color: var(--muted); background: var(--lavender); }
+
+/* ---------- Cards ---------- */
+.middle,
+.bottom {
+  display: grid;
+  gap: var(--report-gap);
+}
+
+.middle { grid-template-columns: minmax(0, 64fr) minmax(0, 36fr); }
+.bottom { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.page .card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 14px 16px;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.cardHeader > div:first-child {
+  min-width: 0;
+}
+
+.page .cardHeader h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.cardHeader h2:focus {
+  outline: 2px solid var(--purple-active);
+  outline-offset: 3px;
+}
+
+.headingIcon {
+  display: grid;
+  flex: none;
+  color: var(--purple);
+}
+
+.caption {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.page .cardAction {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+  min-height: 30px;
+  padding: 0 10px;
+  border-radius: 9px;
+  color: var(--purple);
+  background: var(--lavender);
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 200ms;
+}
+
+.page .cardAction:hover {
+  background: #e6dbff;
+}
+
+/* ---------- Bookings overview ---------- */
+.segments {
+  display: flex;
+  flex: none;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 11px;
+  background: var(--lavender);
+}
+
+.page .segments button {
+  min-height: 30px;
+  padding: 0 11px;
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 200ms, color 200ms;
+}
+
+.page .segments button:hover { color: var(--purple); }
+
+.page .segments button[aria-pressed="true"] {
+  color: #fff;
+  background: var(--purple);
+}
+
+.legendRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.legend {
+  display: flex;
+  gap: 4px;
+}
+
+.page .legend button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 0 8px;
+  border-radius: 7px;
+  color: var(--text);
+  font-size: 12.5px;
+}
+
+.page .legend button:disabled { opacity: 1; }
+.page .legend button:hover:enabled { background: var(--lavender); }
+.page .legend button[aria-pressed="false"] { color: var(--muted); text-decoration: line-through; }
+.legend button[aria-pressed="false"] i { opacity: 0.35; }
+
+.legend i,
+.tooltip i {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+.overviewChart,
+.revenueChart {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.overviewChart { height: 236px; min-height: 236px; }
+.revenueChart { height: 196px; min-height: 196px; }
+
+.overviewChart > :first-child,
+.revenueChart > :first-child {
+  position: absolute;
+  inset: 0;
+}
+
+.chartNote {
+  position: absolute;
+  inset: 40% 0 auto;
+  color: var(--muted);
+  text-align: center;
+  pointer-events: none;
+}
+
+.columns {
+  position: absolute;
+}
+
+.columnButtons {
+  display: flex;
+  height: 100%;
+}
+
+.page .columnButtons button {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0;
+  border-radius: 6px;
+}
+
+.page .columnButtons .columnActive {
+  background: rgba(87, 38, 212, 0.07);
+}
+
+.page .columnButtons button:focus-visible {
+  outline-offset: -2px;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: calc(100% + 2px);
+  z-index: 5;
+  display: grid;
+  gap: 3px;
+  padding: 8px 11px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(50, 22, 140, 0.16);
+  font-size: 12.5px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.tooltip > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+}
+
+.tooltip b {
+  margin-left: auto;
+  padding-left: 12px;
+  color: var(--text);
+}
+
+.unavailable {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 236px;
+  padding: 18px 12px;
+  border-radius: 12px;
+  background: #fbf9ff;
+  text-align: center;
+}
+
+.unavailable > svg { color: var(--purple); }
+.unavailable p { max-width: 400px; color: var(--muted); }
+
+.unavailable > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+/* ---------- Service distribution ---------- */
+.donutLayout {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: clamp(10px, 1.2vw, 20px);
+}
+
+.donut {
+  position: relative;
+  flex: 0 1 188px;
+  min-width: 140px;
+  aspect-ratio: 1;
+}
+
+.donut > :first-child {
+  position: absolute;
+  inset: 0;
+}
+
+.donutCenter {
+  position: absolute;
+  inset: 20%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
+}
+
+.donutCenter strong {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.donutCenter span {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.25;
+}
+
+.donutLegend {
+  flex: 1;
+  min-width: 0;
+}
+
+.page .donutLegend button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 34px;
+  padding: 3px 7px;
+  border-radius: 8px;
+  font-size: 13px;
+  text-align: left;
+}
+
+.page .donutLegend button.legendActive {
+  background: var(--lavender);
+}
+
+.donutLegend i {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.donutLegend span {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ---------- Services ---------- */
+.services {
+  display: grid;
+  flex: 1;
+  align-content: space-around;
+}
+
+:is(.page, .panel) .services button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 56px;
+  padding: 7px 6px;
+  border-radius: 10px;
+  text-align: left;
+  transition: background 200ms;
+}
+
+:is(.page, .panel) .services button:hover,
+.page .timeline button:hover {
+  background: #faf7ff;
+}
+
+.rank {
+  flex: none;
+  width: 16px;
+  color: var(--purple);
+  font-weight: 800;
+  text-align: center;
+}
+
+.serviceIcon,
+.eventIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  color: var(--purple);
+  background: var(--lavender);
+}
+
+.serviceMain {
+  display: grid;
+  flex: 1;
+  gap: 7px;
+  min-width: 0;
+}
+
+.serviceMain > span:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 10px;
+}
+
+.serviceMain strong { font-size: 13.5px; }
+.serviceMain > span:first-child > span { color: var(--muted); font-size: 12.5px; }
+
+.bar {
+  height: 6px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #ece5fb;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--purple-active);
+}
+
+/* ---------- Activities ---------- */
+.timeline {
+  display: grid;
+  flex: 1;
+  grid-auto-rows: 1fr;
+}
+
+.timeline li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-left: 17px;
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 5px;
+  width: 2px;
+  background: #cbb8f8;
+}
+
+.timeline li:first-child::before { top: 50%; }
+.timeline li:last-child::before { bottom: 50%; }
+
+.timeline li::after {
+  content: "";
+  position: absolute;
+  top: calc(50% - 5px);
+  left: 1px;
+  width: 10px;
+  height: 10px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: var(--purple);
+}
+
+.page .timeline button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 58px;
+  padding: 6px;
+  border-radius: 10px;
+  text-align: left;
+  transition: background 200ms;
+}
+
+.page .eventIcon { width: 34px; height: 34px; }
+
+.eventText {
+  flex: 1;
+  min-width: 0;
+}
+
+.eventText strong,
+.eventText span {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.eventText strong { font-size: 13.5px; line-height: 1.3; }
+.eventText span { color: var(--muted); font-size: 12.5px; }
+
+.timeline time {
+  flex: none;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: right;
+}
+
+/* The exact time joins the relative one while the event has keyboard focus. */
+.exactTime {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.timeline button:focus-visible .exactTime {
+  position: static;
+  display: block;
+  width: 88px;
+  height: auto;
+  clip-path: none;
+}
+
+/* ---------- Detail panels ---------- */
+.panel {
+  display: grid;
+  gap: 14px;
+}
+
+.panel > * { min-width: 0; }
+
+.panel .lead { color: var(--muted); }
+
+.page .note,
+.panel .note {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.panel .partial {
+  color: var(--orange);
+  font-weight: 600;
+}
+
+.panel .source {
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.panelActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.page .empty,
+.panel .empty {
+  margin: auto;
+  padding: 24px 0;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* ---------- Loading ---------- */
+.skeleton {
+  display: grid;
+  gap: var(--report-gap);
+}
+
+.skeleton span {
+  height: 260px;
+  border-radius: 15px;
+  background: #ece5fb;
+  animation: pulse 1.2s ease-in-out infinite alternate;
+}
+
+.skeleton span:first-child { height: 92px; }
+
+@keyframes pulse { to { opacity: 0.5; } }
+
+/* ---------- Smaller screens ---------- */
+@media (max-width: 1365px) {
+  .page .segments button { padding: 0 8px; }
+}
+
+@media (max-width: 1100px) {
+  .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bottom { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bottom > :nth-child(2) { grid-column: 1 / -1; grid-row: 1; }
+}
+
+/* Beside the bookings chart the ring and its legend no longer fit in one row. */
+@media (min-width: 961px) and (max-width: 1279px) {
+  .donutLayout { flex-direction: column; justify-content: center; }
+  .donut { flex: none; width: 150px; }
+  .donutCenter { inset: 17%; }
+  .donutCenter strong { font-size: 19px; }
+  .donutLegend { flex: none; width: 100%; }
+  .page .donutLegend button { min-height: 27px; }
+}
+
+@media (max-width: 960px) {
+  .middle { grid-template-columns: minmax(0, 1fr); }
+  .donutLayout { justify-content: center; }
+  .donutLegend { max-width: 340px; }
+}
+
+@media (max-width: 767px) {
+  .bottom { grid-template-columns: minmax(0, 1fr); }
+  .bottom > :nth-child(2) { grid-row: auto; }
+  .page .slogan { display: none; }
+}
+
+@media (max-width: 560px) {
+  .banner { --banner-height: 92px; gap: 10px; }
+  .bannerIcon,
+  .bannerDivider { display: none; }
+  .bannerArt { height: 66px; }
+  .page .bannerCopy h1 { font-size: 20px; }
+
+  .page .kpi { flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px; }
+  .kpiIcon { width: 38px; height: 38px; }
+  .kpiText { width: 100%; }
+
+  .page .card { padding: 13px 12px; }
+  .cardHeader:has(.segments) { flex-direction: column; }
+  .segments { flex-wrap: wrap; width: 100%; }
+  .page .segments button { flex: 1; min-height: 38px; }
+  .page .cardAction { min-height: 38px; }
+  .page .legend button { min-height: 38px; }
+
+  .donutLayout { flex-direction: column; }
+  .donut { flex: none; width: 184px; }
+  .donutLegend { width: 100%; }
+  .page .donutLegend button { min-height: 40px; }
+}
+
+@media (max-width: 379px) {
+  .bannerArt .plant { display: none; }
+}

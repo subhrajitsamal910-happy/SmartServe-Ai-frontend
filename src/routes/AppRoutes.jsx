@@ -1,4 +1,5 @@
-import { Navigate, Route, Routes } from "react-router-dom";
+import { lazy, Suspense } from "react";
+import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 
 import Login from "../features/auth/Login";
 import Register from "../features/auth/Register";
@@ -19,6 +20,34 @@ import MyBookings from "../features/customer/pages/MyBookings";
 import MyPayments from "../features/customer/pages/MyPayments";
 import MyReviews from "../features/customer/pages/MyReviews";
 import CustomerSupport from "../features/customer/pages/CustomerSupport";
+
+// Loaded on demand so the provider and admin areas are not downloaded by other pages.
+const ProviderLayout = lazy(() => import("../features/service-provider/components/ProviderLayout"));
+const ProviderDashboard = lazy(() => import("../features/service-provider/pages/ProviderDashboard"));
+const ProviderProfile = lazy(() => import("../features/service-provider/pages/ProviderProfile"));
+const ProviderServices = lazy(() => import("../features/service-provider/pages/ProviderServices"));
+const ProviderBookings = lazy(() => import("../features/service-provider/pages/ProviderBookings"));
+const ActiveServices = lazy(() => import("../features/service-provider/pages/ActiveServices"));
+const ProviderEarnings = lazy(() => import("../features/service-provider/pages/ProviderEarnings"));
+const ProviderReviews = lazy(() => import("../features/service-provider/pages/ProviderReviews"));
+const ProviderNotifications = lazy(() => import("../features/service-provider/pages/ProviderNotifications"));
+const ProviderSettings = lazy(() => import("../features/service-provider/pages/ProviderSettings"));
+
+const AdminLayout = lazy(() => import("../features/admin/components/AdminLayout"));
+const AdminDashboard = lazy(() => import("../features/admin/pages/AdminDashboard"));
+const AdminProfile = lazy(() => import("../features/admin/pages/AdminProfile"));
+const AdminComplaints = lazy(() => import("../features/admin/pages/AdminComplaints"));
+const AdminPayments = lazy(() =>import("../features/admin/pages/AdminPayments"));
+const AdminProviderVerification = lazy(() => import("../features/admin/pages/AdminProviderVerification"));
+const AdminProviders = lazy(() => import("../features/admin/pages/AdminProviders"));
+const AdminServiceCategories = lazy(() => import("../features/admin/pages/AdminServiceCategories"));
+const AdminReports = lazy(() => import("../features/admin/pages/AdminReports"));
+
+/** Earlier addresses of the provider's bookings. Filters in the address are kept. */
+function OldBookingsRoute() {
+  const { search } = useLocation();
+  return <Navigate to={{ pathname: "/service-provider/booking-management", search }} replace />;
+}
 
 export default function AppRoutes() {
   return (
@@ -60,12 +89,55 @@ export default function AppRoutes() {
         element={<ProviderSuccess />}
       />
 
+      {/* Service Provider Workspace */}
+      <Route
+        element={
+          <Suspense fallback={null}>
+            <ProviderLayout />
+          </Suspense>
+        }
+      >
+        <Route path="/service-provider/dashboard" element={<ProviderDashboard />} />
+        <Route path="/service-provider/profile" element={<ProviderProfile />} />
+        <Route path="/service-provider/my-profile" element={<Navigate to="/service-provider/profile" replace />} />
+        <Route path="/service-provider/services" element={<ProviderServices />} />
+        <Route path="/service-provider/booking-management" element={<ProviderBookings />} />
+        <Route path="/service-provider/bookings" element={<OldBookingsRoute />} />
+        <Route path="/service-provider/manage-bookings" element={<OldBookingsRoute />} />
+        <Route path="/service-provider/active-services" element={<ActiveServices />} />
+        <Route path="/service-provider/earnings" element={<ProviderEarnings />} />
+        <Route path="/service-provider/reviews" element={<ProviderReviews />} />
+        <Route path="/service-provider/notifications" element={<ProviderNotifications />} />
+        <Route path="/service-provider/settings" element={<ProviderSettings />} />
+      </Route>
+
       <Route path="/customer/dashboard" element={<CustomerDashboard />} />
       <Route path="/customer/profile" element={<MyProfile />} />
       <Route path="/customer/bookings" element={<MyBookings />} />
       <Route path="/customer/payments" element={<MyPayments />} />
       <Route path="/customer/reviews" element={<MyReviews />} />
       <Route path="/customer/support" element={<CustomerSupport />} />
+
+      {/* Admin Pages */}
+      <Route
+        element={
+          <Suspense fallback={null}>
+            <AdminLayout />
+          </Suspense>
+        }
+      >
+        <Route path="/admin/dashboard" element={<AdminDashboard />} />
+        <Route path="/admin/profile" element={<AdminProfile />} />
+        <Route path="/admin/complaints" element={<AdminComplaints />} />
+        <Route path="/admin/providers" element={<AdminProviders />} />
+        <Route path="/admin/provider-verification" element={<AdminProviderVerification />} />
+        <Route path="/admin/service-categories" element={<AdminServiceCategories />} />
+        <Route path="/admin/reports" element={<AdminReports />} />
+        <Route path="/admin/payments" element={<AdminPayments />}
+  
+  
+/>
+      </Route>
 
       {/* Redirect Unknown URLs */}
       <Route path="*" element={<Navigate to="/" replace />} />
