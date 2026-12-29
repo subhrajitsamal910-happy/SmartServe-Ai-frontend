@@ -4,7 +4,7 @@
  */
 const DEMO_ACCOUNTS = [
   { email: "customer@gmail.com", password: "cust@123", dashboard: "/customer/dashboard" },
-  { email: "providor@gmail.com", password: "prov@123", dashboard: "/service-provider/dashboard" },
+  { email: "provider@gmail.com", password: "prov@123", dashboard: "/service-provider/dashboard" },
   { email: "admin@gmail.com", password: "admi@123", dashboard: "/admin/dashboard" },
 ];
 

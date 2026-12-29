@@ -4,7 +4,7 @@ import { findDashboard } from "./demoAccounts.js";
 
 test("each demo account opens its own dashboard", () => {
   assert.equal(findDashboard("customer@gmail.com", "cust@123"), "/customer/dashboard");
-  assert.equal(findDashboard("providor@gmail.com", "prov@123"), "/service-provider/dashboard");
+  assert.equal(findDashboard("provider@gmail.com", "prov@123"), "/service-provider/dashboard");
   assert.equal(findDashboard(" Admin@Gmail.com ", "admi@123"), "/admin/dashboard");
 });
 
