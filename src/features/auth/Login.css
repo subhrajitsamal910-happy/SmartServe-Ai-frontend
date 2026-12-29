@@ -27,6 +27,7 @@
 /* Left image panel */
 
 .login-visual {
+  /* theme: same */
   position: relative;
   min-height: 710px;
   overflow: hidden;
@@ -53,6 +54,7 @@
 }
 
 .visual-overlay {
+  /* theme: same */
   position: absolute;
   inset: 0;
   display: flex;
@@ -68,6 +70,7 @@
 }
 
 .visual-tagline {
+  /* theme: same */
   display: flex;
   align-items: center;
   gap: 12px;
@@ -79,12 +82,14 @@
 }
 
 .visual-tagline span {
+  /* theme: same */
   width: 23px;
   height: 2px;
   background: white;
 }
 
 .visual-overlay h2 {
+  /* theme: same */
   font-size: clamp(32px, 3.3vw, 54px);
   line-height: 1.08;
   font-weight: 750;

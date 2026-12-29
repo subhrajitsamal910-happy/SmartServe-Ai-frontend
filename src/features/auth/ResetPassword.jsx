@@ -173,7 +173,7 @@ export default function ResetPassword() {
           {/* Back to Login */}
 
           <div className="reset-back">
-            <Link to="/">
+            <Link to="/login">
               <span>←</span>
               Back to log in
             </Link>

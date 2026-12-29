@@ -1,10 +1,16 @@
-import React from "react";
-import { useNavigate } from "react-router-dom";
+import React, { useEffect } from "react";
+import { useNavigate, useNavigationType } from "react-router-dom";
 import serviceProviderImage from "../../../assets/images/service-provider.png";
 import "../styles/ProviderWelcome.css";
+import ThemeToggle from "../../../theme/ThemeToggle";
 
 function ProviderWelcome() {
   const navigate = useNavigate();
+  const navigation = useNavigationType();
+
+  useEffect(() => {
+    if (navigation !== "POP") window.scrollTo(0, 0);
+  }, [navigation]);
 
   const handleStartRegistration = () => {
     navigate("/service-provider/register/step-1");
@@ -12,6 +18,7 @@ function ProviderWelcome() {
 
   return (
     <main className="provider-welcome-page">
+      <ThemeToggle className="theme-toggle-corner" />
       <section className="provider-welcome-card">
         {/* Left Content */}
         <div className="provider-welcome-content">

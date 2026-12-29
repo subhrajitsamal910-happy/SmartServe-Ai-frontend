@@ -1,32 +1,29 @@
-import { Link } from "react-router-dom";
-import PanelPage from "../components/PanelPage";
-import { ACTIVE_SERVICES_ROUTE, dayLink } from "../data/navigation";
-import { useProviderSchedule } from "../hooks/useProviderSchedule";
-import { dayState, daySummary, formatMoney, plural, shortDate, weekdayName, weekOf } from "../utils/providerSchedule";
-import p from "../styles/ProviderLayout.module.css";
+import BookingOverview from "../components/dashboard/BookingOverview";
+import DashboardStats from "../components/dashboard/DashboardStats";
+import EarningsSummary from "../components/dashboard/EarningsSummary";
+import GrowthBanner from "../components/dashboard/GrowthBanner";
+import RecentBookings from "../components/dashboard/RecentBookings";
+import TopServices from "../components/dashboard/TopServices";
+import WelcomeBanner from "../components/dashboard/WelcomeBanner";
+import useProviderDashboard from "../hooks/useProviderDashboard";
+import d from "../styles/ProviderDashboard.module.css";
 
 export default function ProviderDashboard() {
-  const state = useProviderSchedule();
-  const days = weekOf(state.today).map((date) => ({ date, summary: daySummary(state, date) }));
-  const total = (key) => days.reduce((sum, { summary }) => sum + summary[key], 0);
+  const data = useProviderDashboard();
+  const { bookings, today } = data;
   return (
-    <PanelPage
-      title={`Welcome, ${state.profile.name.split(" ")[0]}`}
-      text={`This week: ${plural(total("bookings"), "booking")}, ${formatMoney(total("earnings"))} earned`}
-      action={<Link className={p.primary} to={ACTIVE_SERVICES_ROUTE}>Open Active Services</Link>}
-    >
-      <ul className={p.lines}>
-        {days.map(({ date, summary }) => {
-          const status = dayState(summary, weekdayName(date));
-          return (
-            <li key={date}>
-              <Link to={dayLink(date)}>{weekdayName(date)}, {shortDate(date)}{date === state.today && " (today)"}</Link>
-              <span>{summary.active} of {plural(summary.total, "service")} · {plural(summary.bookings, "booking")} · {formatMoney(summary.earnings)}</span>
-              <span className={p.pill} data-tone={status.tone}>{status.label}</span>
-            </li>
-          );
-        })}
-      </ul>
-    </PanelPage>
+    <div className={d.page}>
+      <WelcomeBanner profile={data.profile} verified={data.verified} />
+      <DashboardStats {...data} />
+      <div className={d.analytics}>
+        <BookingOverview bookings={bookings} today={today} />
+        <RecentBookings recent={data.recent} services={data.services} hours={data.settings.hours} />
+      </div>
+      <div className={d.bottom}>
+        <TopServices top={data.top} />
+        <EarningsSummary bookings={bookings} today={today} />
+        <GrowthBanner />
+      </div>
+    </div>
   );
 }

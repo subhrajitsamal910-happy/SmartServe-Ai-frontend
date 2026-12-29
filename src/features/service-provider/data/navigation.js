@@ -13,7 +13,7 @@ export const NAV_ITEMS = [
   { label: "My Profile", icon: "user", to: PROFILE_ROUTE },
   { label: "My Services", icon: "wrench", to: SERVICES_ROUTE },
   { label: "Manage Bookings", icon: "calendar", to: BOOKINGS_ROUTE, badge: "pending" },
-  { label: "Active Services", icon: "calendar", to: ACTIVE_SERVICES_ROUTE },
+  { label: "Active Services", icon: "calendarCheck", to: ACTIVE_SERVICES_ROUTE },
   { label: "Earnings", icon: "wallet", to: EARNINGS_ROUTE },
   { label: "Reviews", icon: "star", to: REVIEWS_ROUTE },
   { label: "Notifications", icon: "bell", to: NOTIFICATIONS_ROUTE, badge: "unread" },

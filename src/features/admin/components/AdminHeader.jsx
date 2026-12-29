@@ -28,6 +28,7 @@ import NotificationDropdown from "./NotificationDropdown";
 import ProfileDropdown from "./ProfileDropdown";
 
 import s from "../styles/AdminDashboard.module.css";
+import ThemeToggle from "../../../theme/ThemeToggle";
 
 // ==========================================
 // ADMIN HEADER COMPONENT
@@ -125,6 +126,8 @@ export default function AdminHeader({
       {/* ================================== */}
 
       <div className={s.headerActions}>
+
+        <ThemeToggle />
 
         {/* Notification Bell */}
 

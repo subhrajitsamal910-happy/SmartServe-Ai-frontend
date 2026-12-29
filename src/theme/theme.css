@@ -1,0 +1,23 @@
+/* Theme basics. The colours of each page are handled by themeColors.js. */
+:root { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+/* Places of the button in headers without an actions area. */
+button.theme-toggle-end { margin-left: auto; }
+button.theme-toggle-corner { position: absolute; z-index: 2; top: 16px; right: 16px; }
+
+/* Chart colours are written in the components. */
+[stroke="#EBE6F6" i], [stroke="#ece6f8" i], [stroke="#D9D0EE" i], [stroke="#d9cff2" i] { stroke: light-dark(#e6dff5, #39324f); }
+[stroke="#5726D4" i], [stroke="#5E2AE3" i], [stroke="#6937ed" i] { stroke: light-dark(#5726d4, #8f62f7); }
+[fill="#5726D4" i], [fill="#5E2AE3" i], [fill="#6937ed" i] { fill: light-dark(#5726d4, #8f62f7); }
+[fill="#625B7C" i], [fill="#4a4168" i], [fill="#1D1451" i], [fill="#2b2058" i] { fill: light-dark(#4f4869, #cfc7e6); }
+
+/* Series colours in legends and tooltips, as the browser writes them. */
+:root[data-theme="dark"] [style*="rgb(87, 38, 212)"] { background: #8f62f7 !important; }
+
+/* Dark purple artwork without a background of its own. */
+:root[data-theme="dark"] img[src*="smart-serve-logo"][src*="webp"] { filter: brightness(1.75) saturate(0.8); }
+:root[data-theme="dark"] img:is([src*="profile-slogan"], [src*="complaint-slogan"]) { filter: brightness(0) invert(0.86); }
+
+/* Axis labels: the chart library writes their colour into the style attribute. */
+:root[data-theme="dark"] text:is([style*="rgb(98, 91, 124)"], [style*="rgb(74, 65, 104)"]) { fill: #cfc7e6 !important; }

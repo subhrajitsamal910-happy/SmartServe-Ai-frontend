@@ -2,6 +2,7 @@ import React, { useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import "../styles/CustomerSupport.css";
 import logo from "../../../assets/images/smart-serve-logo.png";
+import ThemeToggle from "../../../theme/ThemeToggle";
 const faqs = [
   {
     question: "How can I book a service?",
@@ -106,7 +107,7 @@ function CustomerSupport() {
         <button
           className="customer-logout"
           onClick={() => {
-            window.location.href = "/";
+            window.location.href = "/login";
           }}
         >
           ⇥ &nbsp; Logout
@@ -123,6 +124,7 @@ function CustomerSupport() {
           </div>
 
           <div className="support-topbar-right">
+            <ThemeToggle />
             <button className="support-bell" aria-label="Notifications">
               ♟<span>3</span>
             </button>

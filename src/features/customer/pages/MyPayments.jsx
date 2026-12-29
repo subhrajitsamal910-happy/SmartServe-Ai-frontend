@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "../styles/MyPayments.css";
 import logo from "../../../assets/images/smart-serve-logo.png";
+import ThemeToggle from "../../../theme/ThemeToggle";
 const initialPayments = [
   {
     id: "PAY123456",
@@ -112,7 +113,7 @@ Thank you for using Smart Serve AI!
             <span>?</span> Help & Support
           </Link>
 
-          <Link to="/" className="payments-nav-item logout-item">
+          <Link to="/login" className="payments-nav-item logout-item">
             <span>⇥</span> Logout
           </Link>
         </nav>
@@ -126,6 +127,7 @@ Thank you for using Smart Serve AI!
           </div>
 
           <div className="payments-user">
+            <ThemeToggle />
             <button className="payments-bell" type="button">
               ♟ <span>3</span>
             </button>

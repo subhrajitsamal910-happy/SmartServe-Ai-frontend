@@ -4,6 +4,7 @@ import logo from "../../../assets/images/provider/active-services/smart-serve-lo
 import Icon from "../../admin/components/Icon";
 import { NAV_ITEMS } from "../data/navigation";
 import { useProviderSchedule, useProviderUi } from "../hooks/useProviderSchedule";
+import FilledIcon from "./FilledIcon";
 import p from "../styles/ProviderLayout.module.css";
 
 export default function ProviderSidebar({ open, onClose }) {
@@ -31,7 +32,7 @@ export default function ProviderSidebar({ open, onClose }) {
         <nav aria-label="Provider">
           {NAV_ITEMS.map(({ label, icon, to, badge }) => (
             <NavLink key={to} to={to} title={label} className={({ isActive }) => `${p.navItem} ${isActive ? p.navActive : ""}`} onClick={onClose}>
-              <Icon name={icon} size={20} />
+              <FilledIcon name={icon} size={21} />
               <span className={p.navLabel}>{label}</span>
               {badges[badge]?.count > 0 && (
                 <b className={p.badge}>{badges[badge].count}<span className={p.srOnly}> {badges[badge].label}</span></b>

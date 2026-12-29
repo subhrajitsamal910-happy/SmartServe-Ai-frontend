@@ -1,6 +1,6 @@
 
-import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { useEffect, useState } from 'react'
+import { Link, useNavigationType } from 'react-router-dom'
 import AuthNavbar from '../../components/layout/AuthNavbar'
 import './Register.css'
 
@@ -90,6 +90,11 @@ function EyeIcon({ visible }) {
 }
 
 export default function Register() {
+  const navigation = useNavigationType()
+  useEffect(() => {
+    if (navigation !== 'POP') window.scrollTo(0, 0)
+  }, [navigation])
+
   const [form, setForm] = useState(initialForm)
   const [showPassword, setShowPassword] = useState(false)
   const [showConfirmPassword, setShowConfirmPassword] = useState(false)
@@ -222,7 +227,7 @@ export default function Register() {
     <div className="register-page">
       <div className="register-container">
 
-        <AuthNavbar showSignIn />
+        <AuthNavbar showLinks={false} />
 
         <main className="register-card">
           <div className="register-heading">
@@ -308,7 +313,7 @@ export default function Register() {
 
           <div className="register-footer">
             <span>Already have an account?</span>
-            <Link to="/">Log in</Link>
+            <Link to="/login">Log in</Link>
           </div>
 
         </main>

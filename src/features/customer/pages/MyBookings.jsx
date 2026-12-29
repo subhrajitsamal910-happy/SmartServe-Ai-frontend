@@ -2,6 +2,7 @@ import React, { useMemo, useState } from "react";
 import { NavLink } from "react-router-dom";
 import "../styles/MyBookings.css";
 import logo from "../../../assets/images/smart-serve-logo.png";
+import ThemeToggle from "../../../theme/ThemeToggle";
 const initialBookings = [
   {
     id: "SSB00124",
@@ -161,7 +162,7 @@ function MyBookings() {
 
         <button
           className="bookings-logout"
-          onClick={() => (window.location.href = "/")}
+          onClick={() => (window.location.href = "/login")}
         >
           ⇥ <span>Logout</span>
         </button>
@@ -175,6 +176,7 @@ function MyBookings() {
           </label>
 
           <div className="bookings-topbar-right">
+            <ThemeToggle />
             <button
               className="bookings-bell"
               aria-label="Notifications"

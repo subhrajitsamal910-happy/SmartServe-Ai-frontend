@@ -1,10 +1,29 @@
-import { useState } from "react";
+import { useLayoutEffect, useState } from "react";
 import AuthNavbar from "../../components/layout/AuthNavbar";
 import "./Login.css";
 import workerImage from "../../assets/images/login-worker.webp";
-import { Link } from "react-router-dom";
+import { Link, useNavigate, useNavigationType, useSearchParams } from "react-router-dom";
+import { findDashboard } from "./demoAccounts";
+
+// Chosen on the role selection page. It only changes the text and gives no access.
+const ROLES = {
+  customer: { account: "customer account", signUp: "/register" },
+  provider: { account: "service provider account", signUp: "/service-provider" },
+  admin: { account: "administrator account", signUp: "/register" },
+};
+const ANY_ROLE = { account: "account", signUp: "/register" };
 
 export default function Login() {
+  const [params] = useSearchParams();
+  const role = params.get("role");
+  const { account, signUp } = Object.hasOwn(ROLES, role) ? ROLES[role] : ANY_ROLE;
+  const navigation = useNavigationType();
+  const navigate = useNavigate();
+
+  useLayoutEffect(() => {
+    if (navigation !== "POP") window.scrollTo(0, 0); // Back and Forward keep their own position
+  }, [navigation]);
+
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
@@ -18,7 +37,14 @@ export default function Login() {
       return;
     }
 
-    setMessage("Frontend demo: Login form submitted successfully.");
+    const dashboard = findDashboard(email, password);
+    if (!dashboard) {
+      setMessage("Incorrect email or password. Please try again.");
+      return;
+    }
+
+    window.scrollTo(0, 0); // the dashboard starts at its top, also on phones
+    navigate(dashboard);
   };
 
   return (
@@ -54,7 +80,7 @@ export default function Login() {
             <div className="login-form-content">
               <h1>Welcome back</h1>
               <p className="login-subtitle">
-                Log in to your Smart Serve account.
+                Log in to your Smart Serve {account}.
               </p>
 
               <form onSubmit={handleLogin}>
@@ -170,7 +196,7 @@ export default function Login() {
 
                 <div className="login-options">
                   <p>
-                    Don't have an account? <Link to="/register">Sign up</Link>
+                    Don't have an account? <Link to={signUp}>Sign up</Link>
                   </p>
 
                   <Link to="/forgot-password">Forgot password?</Link>

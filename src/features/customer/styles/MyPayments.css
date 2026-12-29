@@ -118,6 +118,7 @@
 }
 
 .payments-search input {
+  background: transparent;
   width: 100%;
   border: none;
   outline: none;

@@ -1,0 +1,16 @@
+button.toggle { display: inline-grid; flex: none; place-items: center; box-sizing: border-box; width: 42px; height: 42px; padding: 0; border: 1px solid light-dark(#ddd3f6, #4b4170); border-radius: 50%; color: light-dark(#4c22c4, #ffd479); background: light-dark(#ffffff, #2a2342); cursor: pointer; transition: background 150ms; }
+button.toggle:hover { background: light-dark(#eee7ff, #3a3059); }
+button.toggle:focus-visible { outline: 3px solid light-dark(#5726d4, #b9a2ff); outline-offset: 2px; }
+button.toggle[data-on-dark] { border-color: rgba(255, 255, 255, 0.35); color: light-dark(#f2ecff, #ffd479); background: light-dark(#2a2342, #2a2342); }
+button.toggle svg { display: block; width: 21px; height: 21px; }
+
+button.labelled { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+button.labelled span { display: inline-flex; align-items: center; gap: 5px; height: 28px; padding: 0 11px; border: solid light-dark(#cbbcf8, #4b4170); border-width: 1px 0; color: light-dark(#0b1764, #e6e0ff); background: light-dark(#ffffff, #2a2342); }
+button.labelled span:first-child { border-left-width: 1px; border-radius: 15px 0 0 15px; }
+button.labelled span:last-child { border-right-width: 1px; border-radius: 0 15px 15px 0; }
+button.labelled span[data-on] { border-color: #6231e6; border-radius: 15px; color: #fff; background: #6231e6; }
+button.labelled:hover span:not([data-on]) { background: light-dark(#eee7ff, #3a3059); }
+button.labelled:focus-visible { border-radius: 15px; outline: 3px solid light-dark(#5726d4, #b9a2ff); outline-offset: 1px; }
+@media (max-width: 360px) {
+  button.labelled { font-size: 0; }
+}

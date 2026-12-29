@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "../styles/ProviderStep4.css";
+import ThemeToggle from "../../../theme/ThemeToggle";
 
 function ProviderStep4() {
   const navigate = useNavigate();
@@ -62,6 +63,7 @@ function ProviderStep4() {
           </div>
           <h1>Smart Serve</h1>
         </div>
+        <ThemeToggle onDark className="theme-toggle-end" />
       </header>
 
       <div className="provider-password-container">

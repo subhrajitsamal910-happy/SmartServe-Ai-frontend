@@ -1,11 +1,13 @@
 import { lazy, Suspense } from "react";
-import { Navigate, Route, Routes, useLocation } from "react-router-dom";
+import { Navigate, Outlet, Route, Routes, useLocation } from "react-router-dom";
 
 import Login from "../features/auth/Login";
 import Register from "../features/auth/Register";
 import ForgotPassword from "../features/auth/ForgotPassword";
 import ResetPassword from "../features/auth/ResetPassword";
 import PasswordResetSuccess from "../features/auth/PasswordResetSuccess";
+
+import HomePage from "../features/public/pages/HomePage";
 
 import ProviderWelcome from "../features/service-provider/pages/ProviderWelcome";
 import ProviderStep1 from "../features/service-provider/pages/ProviderStep1";
@@ -20,6 +22,9 @@ import MyBookings from "../features/customer/pages/MyBookings";
 import MyPayments from "../features/customer/pages/MyPayments";
 import MyReviews from "../features/customer/pages/MyReviews";
 import CustomerSupport from "../features/customer/pages/CustomerSupport";
+
+const RoleSelectionPage = lazy(() => import("../features/public/pages/RoleSelectionPage"));
+const ServicesPage = lazy(() => import("../features/public/pages/ServicesPage"));
 
 // Loaded on demand so the provider and admin areas are not downloaded by other pages.
 const ProviderLayout = lazy(() => import("../features/service-provider/components/ProviderLayout"));
@@ -49,11 +54,19 @@ function OldBookingsRoute() {
   return <Navigate to={{ pathname: "/service-provider/booking-management", search }} replace />;
 }
 
+/** The customer pages link here. Their search and category are kept. */
+function BrowseServicesRoute() {
+  const { search } = useLocation();
+  return <Navigate to={{ pathname: "/services", search }} replace />;
+}
+
 export default function AppRoutes() {
   return (
     <Routes>
+      <Route path="/" element={<HomePage />} />
+
       {/* Authentication Pages */}
-      <Route path="/" element={<Login />} />
+      <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/reset-password" element={<ResetPassword />} />
@@ -61,6 +74,15 @@ export default function AppRoutes() {
         path="/password-reset-success"
         element={<PasswordResetSuccess />}
       />
+
+      {/* Role Selection */}
+      <Route element={<Suspense fallback={null}><Outlet /></Suspense>}>
+        <Route path="/choose-role" element={<RoleSelectionPage />} />
+        <Route path="/services" element={<ServicesPage />} />
+        <Route path="/provider/login" element={<Navigate to="/login?role=provider" replace />} />
+        <Route path="/admin/login" element={<Navigate to="/login?role=admin" replace />} />
+      </Route>
+      <Route path="/customer/browse-services" element={<BrowseServicesRoute />} />
 
       {/* Service Provider Pages */}
       <Route path="/service-provider" element={<ProviderWelcome />} />

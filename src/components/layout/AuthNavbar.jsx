@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
 import "./AuthNavbar.css";
+import ThemeToggle from "../../theme/ThemeToggle";
 
-export default function AuthNavbar({ showSignIn = false }) {
+export default function AuthNavbar({ showSignIn = false, showLinks = true }) {
   return (
     <header className="auth-navbar">
       <Link to="/" className="brand">
@@ -25,21 +26,27 @@ export default function AuthNavbar({ showSignIn = false }) {
         <span>Smart Serve</span>
       </Link>
 
-      <nav className="navbar-links">
-        <a href="#about">About Us</a>
-        <a href="#contact">Contact Us</a>
-        <a href="#help">Help Center</a>
+      {showLinks ? (
+        <nav className="navbar-links">
+          <Link to="/choose-role">Get Started</Link>
+          <Link to="/#about">About Us</Link>
+          <Link to="/#contact">Contact Us</Link>
+          <Link to="/customer/support">Help Center</Link>
 
-        {showSignIn && (
-          <Link to="/" className="signin-nav">
-            Sign In
+          {showSignIn && (
+            <Link to="/login" className="signin-nav">
+              Sign In
+            </Link>
+          )}
+
+          <Link to="/register" className="signup-nav">
+            Sign Up
           </Link>
-        )}
-
-        <Link to="/register" className="signup-nav">
-          Sign Up
-        </Link>
-      </nav>
+          <ThemeToggle />
+        </nav>
+      ) : (
+        <ThemeToggle />
+      )}
     </header>
   );
 }

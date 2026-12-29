@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "../styles/ProviderStep3.css";
+import ThemeToggle from "../../../theme/ThemeToggle";
 
 function ProviderStep3() {
   const navigate = useNavigate();
@@ -90,6 +91,7 @@ function ProviderStep3() {
 
           <h1>Smart Serve</h1>
         </div>
+        <ThemeToggle onDark className="theme-toggle-end" />
       </header>
 
       <div className="provider-email-container">

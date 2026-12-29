@@ -175,7 +175,7 @@ export default function ForgotPassword() {
           </form>
 
           <div className="forgot-back">
-            <Link to="/">
+            <Link to="/login">
               <span>←</span>
               Back to log in
             </Link>

@@ -1,6 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import "../styles/ProviderSuccess.css";
+import ThemeToggle from "../../../theme/ThemeToggle";
 
 function ProviderSuccess() {
   const navigate = useNavigate();
@@ -30,6 +31,7 @@ function ProviderSuccess() {
           </div>
           <h1>Smart Serve</h1>
         </div>
+        <ThemeToggle onDark className="theme-toggle-end" />
       </header>
 
       {/* Success Card */}
@@ -49,7 +51,7 @@ function ProviderSuccess() {
           <button
             type="button"
             className="success-login-button"
-            onClick={() => navigate("/")}
+            onClick={() => navigate("/login")}
           >
             Go to Login <span>→</span>
           </button>

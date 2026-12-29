@@ -102,9 +102,15 @@
 
 /* Tablet */
 
-@media (max-width: 900px) {
+@media (max-width: 1040px) {
+  .auth-navbar {
+    flex-wrap: wrap;
+    row-gap: 12px;
+  }
+
   .auth-navbar .navbar-links {
-    gap: 18px;
+    flex-wrap: wrap;
+    gap: 12px 18px;
   }
 
   .auth-navbar .brand {

@@ -2,6 +2,7 @@ import React, { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import "../styles/MyReviews.css";
 import logo from "../../../assets/images/smart-serve-logo.png";
+import ThemeToggle from "../../../theme/ThemeToggle";
 
 const initialReviews = [
   {
@@ -130,7 +131,7 @@ export default function MyReviews() {
           </Link>
         </nav>
 
-        <Link to="/" className="customer-reviews-logout">
+        <Link to="/login" className="customer-reviews-logout">
           ⇥ <span>Logout</span>
         </Link>
       </aside>
@@ -148,6 +149,7 @@ export default function MyReviews() {
           </div>
 
           <div className="customer-reviews-user">
+            <ThemeToggle />
             <button type="button" className="customer-reviews-bell">
               ♟<span>3</span>
             </button>

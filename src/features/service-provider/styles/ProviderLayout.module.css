@@ -44,7 +44,7 @@
   position: sticky;
   top: 0;
   z-index: 30;
-  flex: 0 0 clamp(218px, 16vw, 250px);
+  flex: 0 0 clamp(224px, 16vw, 230px);
   display: flex;
   flex-direction: column;
   height: 100vh;
@@ -59,16 +59,16 @@
 .brand img { display: block; width: 70px; height: auto; margin: 0 auto 4px; }
 .brand strong { display: block; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
 .brand span { color: #3c2a86; font-size: 12.5px; font-weight: 600; }
-.sidebar nav { display: grid; gap: 6px; }
+.sidebar nav { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
 
 .shell .navItem {
   position: relative;
   display: flex;
   align-items: center;
-  gap: 13px;
+  gap: 11px;
   width: 100%;
   min-height: 45px;
-  padding: 0 13px;
+  padding: 0 10px;
   border-radius: 11px;
   color: var(--ink);
   font-size: 14px;

@@ -600,6 +600,7 @@
   }
 
   .customer-reviews-topbar {
+    flex-wrap: wrap;
     align-items: flex-start;
   }
 

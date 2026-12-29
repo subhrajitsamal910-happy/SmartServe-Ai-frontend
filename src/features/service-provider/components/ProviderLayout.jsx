@@ -59,7 +59,7 @@ export default function ProviderLayout() {
 
   const signOut = () => {
     signedOut.current = true;
-    navigate("/");
+    navigate("/login");
   };
 
   const closeBooking = () => {

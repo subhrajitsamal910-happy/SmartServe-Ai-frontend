@@ -100,7 +100,7 @@ export function LogoutPanel() {
         <>
           <button type="button" className={s.secondaryButton} onClick={closePanel}>Cancel</button>
           {/* No session exists yet. Clear the auth token here once login stores one. */}
-          <button type="button" className={s.primaryButton} onClick={() => navigate("/")}>Log out</button>
+          <button type="button" className={s.primaryButton} onClick={() => navigate("/login")}>Log out</button>
         </>
       }
     >

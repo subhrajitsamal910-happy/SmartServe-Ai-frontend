@@ -2,6 +2,7 @@ import React, { useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "../styles/MyProfile.css";
 import logo from "../../../assets/images/smart-serve-logo.png";
+import ThemeToggle from "../../../theme/ThemeToggle";
 
 const initialProfile = {
   name: "HAPPY",
@@ -144,7 +145,7 @@ function MyProfile() {
           ))}
         </nav>
 
-        <button className="profile-logout-button" onClick={() => navigate("/")}>
+        <button className="profile-logout-button" onClick={() => navigate("/login")}>
           ⇥ <span>Logout</span>
         </button>
       </aside>
@@ -165,6 +166,7 @@ function MyProfile() {
           </div>
 
           <div className="profile-topbar-actions">
+            <ThemeToggle />
             <button
               className="profile-notification-button"
               onClick={() => navigate("/customer/notifications")}

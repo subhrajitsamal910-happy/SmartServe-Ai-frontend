@@ -4,6 +4,7 @@ import "../styles/CustomerDashboard.css";
 
 // Your actual Smart Serve AI logo
 import logo from "../../../assets/images/smart-serve-logo.png";
+import ThemeToggle from "../../../theme/ThemeToggle";
 
 const categories = [
   { name: "Home Cleaning", icon: "🧹" },
@@ -51,7 +52,7 @@ function CustomerDashboard() {
   };
 
   const handleLogout = () => {
-    navigate("/");
+    navigate("/login");
   };
 
   return (
@@ -119,6 +120,7 @@ function CustomerDashboard() {
           </div>
 
           <div className="customer-topbar-actions">
+            <ThemeToggle />
             {/* Notifications */}
             <div className="customer-dropdown-wrapper">
               <button

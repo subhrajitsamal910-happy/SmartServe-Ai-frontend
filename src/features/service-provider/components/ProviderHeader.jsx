@@ -9,10 +9,12 @@ import { plural } from "../utils/providerSchedule";
 import BookingSearch from "./BookingSearch";
 import BookingHeaderSearch from "./bookings/BookingHeaderSearch";
 import EarningsSearch from "./earnings/EarningsSearch";
+import FilledIcon from "./FilledIcon";
 import NotificationItems from "./NotificationItems";
 import ProviderAvatar from "./ProviderAvatar";
 import ServiceSearch from "./ServiceSearch";
 import p from "../styles/ProviderLayout.module.css";
+import ThemeToggle from "../../../theme/ThemeToggle";
 
 function Bell() {
   const { bookings, notifications } = useProviderSchedule();
@@ -24,7 +26,7 @@ function Bell() {
   return (
     <div className={p.menuWrap} ref={ref}>
       <button type="button" className={p.bell} aria-label={`Notifications, ${unread} new`} aria-expanded={open} onClick={() => setOpen(!open)}>
-        <Icon name="bell" size={23} />
+        <FilledIcon name="bell" size={25} />
         {unread > 0 && <b className={p.badge}>{unread}</b>}
       </button>
       {open && (
@@ -98,7 +100,7 @@ export default function ProviderHeader({ menuOpen, menuButton, onMenu }) {
         <Icon name="menu" size={24} />
       </button>
       <Search />
-      <div className={p.headerActions}><Bell /><ProfileMenu /></div>
+      <div className={p.headerActions}><ThemeToggle /><Bell /><ProfileMenu /></div>
     </header>
   );
 }
